@@ -20,7 +20,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon01"] = new WeaponConfig
 		{
 			Id = "weapon01",
-			Title = "剑",
+			Title = "青云剑",
 			WorldId = "w00",
 			DamageMin = 12,
 			DamageMax = 14,
@@ -40,7 +40,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon02"] = new WeaponConfig
 		{
 			Id = "weapon02",
-			Title = "铁锤",
+			Title = "磐石锤",
 			WorldId = "w00",
 			DamageMin = 11,
 			DamageMax = 17,
@@ -60,7 +60,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon03"] = new WeaponConfig
 		{
 			Id = "weapon03",
-			Title = "弓",
+			Title = "追风弓",
 			WorldId = "w00",
 			DamageMin = 14,
 			DamageMax = 15,
@@ -80,7 +80,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon04"] = new WeaponConfig
 		{
 			Id = "weapon04",
-			Title = "铁拳套",
+			Title = "捏捏拳套",
 			WorldId = "w01",
 			DamageMin = 15,
 			DamageMax = 16,
@@ -100,7 +100,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon05"] = new WeaponConfig
 		{
 			Id = "weapon05",
-			Title = "斧",
+			Title = "开山斧",
 			WorldId = "w01",
 			DamageMin = 9,
 			DamageMax = 18,
@@ -120,7 +120,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon06"] = new WeaponConfig
 		{
 			Id = "weapon06",
-			Title = "长矛",
+			Title = "破云矛",
 			WorldId = "w01",
 			DamageMin = 15,
 			DamageMax = 19,
@@ -140,7 +140,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon07"] = new WeaponConfig
 		{
 			Id = "weapon07",
-			Title = "短柄斧",
+			Title = "疾风开山斧",
 			WorldId = "w02",
 			DamageMin = 16,
 			DamageMax = 21,
@@ -160,7 +160,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon08"] = new WeaponConfig
 		{
 			Id = "weapon08",
-			Title = "钉头锤",
+			Title = "震天杵",
 			WorldId = "w02",
 			DamageMin = 8,
 			DamageMax = 20,
@@ -180,7 +180,7 @@ public class WeaponConfigs : Configs<WeaponConfigs>
 		_configs["weapon09"] = new WeaponConfig
 		{
 			Id = "weapon09",
-			Title = "苦无",
+			Title = "影月镖",
 			WorldId = "w02",
 			DamageMin = 16,
 			DamageMax = 19,

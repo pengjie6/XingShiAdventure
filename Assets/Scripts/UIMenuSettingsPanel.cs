@@ -11,9 +11,6 @@ public class UIMenuSettingsPanel : UIMenuPopup
 	private UIGameButton _buttonClose;
 
 	[SerializeField]
-	private UIGameButton _buttonContactUs;
-
-	[SerializeField]
 	private UIGameButton _twitterButton1;
 
 	[SerializeField]
@@ -21,9 +18,6 @@ public class UIMenuSettingsPanel : UIMenuPopup
 
 	[SerializeField]
 	private UIGameButton _buttonReset;
-
-	[SerializeField]
-	private UIGameButton _promoCodeButton;
 
 	[SerializeField]
 	private UIGameButton _languageButton;
@@ -65,8 +59,6 @@ public class UIMenuSettingsPanel : UIMenuPopup
 		_batterySavingToggle.onValueChanged.AddListener(OnBatterySavingToggled);
 		_musicToggle.onValueChanged.AddListener(OnMusicToggled);
 		_soundFxToggle.onValueChanged.AddListener(OnSoundFXToggled);
-		_buttonContactUs.OnClick(OnContactUsClicked);
-		_promoCodeButton.OnClick(OnPromoCodeClicked);
 		_languageButton.OnClick(OnChooseLanguageClicked);
 		_batterySavingToggle.isOn = !App.Instance.Player.SettingsManager.BatterySavingEnabled;
 		_musicToggle.isOn = !App.Instance.Player.SettingsManager.MusicEnabled;
@@ -95,17 +87,6 @@ public class UIMenuSettingsPanel : UIMenuPopup
 		};
 		_inputPopup.Show();
 		_inputPopup.Init("重置游戏", "请输入 <color=red>重置</color> 来清空你的进度。", "确认重置", onContinue, true, false);
-	}
-
-	private void OnPromoCodeClicked()
-	{
-		Action<string> onContinue = delegate(string inputText)
-		{
-			_inputPopup.Hide();
-			App.Instance.Player.RemoteRewardManager.ValidateCode(inputText);
-		};
-		_inputPopup.Show();
-		_inputPopup.Init("兑换码", "输入兑换码：", "完成", onContinue, false, true);
 	}
 
 	private void OnChooseLanguageClicked()
@@ -202,13 +183,5 @@ public class UIMenuSettingsPanel : UIMenuPopup
 	{
 		CloudUser currentUser = MonoSingleton<Cloud>.Instance.CurrentUser;
 		return (currentUser == null) ? App.Instance.Player.UID : currentUser.PlayfabId;
-	}
-
-	private void OnContactUsClicked()
-	{
-		string str = "%0D%0A%0D%0A%0D%0A版本: " + Application.version + "%0D%0AID: " + GetUID() + "%0D%0A设备: " + SystemInfo.deviceModel + "%0D%0A系统: " + SystemInfo.operatingSystem;
-		string text = "?subject=星石休闲历险 问题反馈&body=" + str;
-		string url = "mailto:dhamelin@gmail.com" + text.Replace(" ", "%20");
-		Application.OpenURL(url);
 	}
 }

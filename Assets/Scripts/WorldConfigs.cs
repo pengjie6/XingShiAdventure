@@ -14,7 +14,7 @@ public class WorldConfigs : Configs<WorldConfigs>
 		_configs["w00"] = new WorldConfig
 		{
 			Id = "w00",
-			Title = "魔法森林",
+			Title = "捏乐竹林",
 			Index = 0,
 			PriceToPlay = LootProfile.Create("lootCoin", 1000),
 			PricePlayIncrement = 100,
@@ -24,7 +24,7 @@ public class WorldConfigs : Configs<WorldConfigs>
 		_configs["w01"] = new WorldConfig
 		{
 			Id = "w01",
-			Title = "地牢",
+			Title = "玄铁地窟",
 			Index = 1,
 			PriceToPlay = LootProfile.Create("lootCoin", 2000),
 			PricePlayIncrement = 200,
@@ -40,7 +40,7 @@ public class WorldConfigs : Configs<WorldConfigs>
 		_configs["w02"] = new WorldConfig
 		{
 			Id = "w02",
-			Title = "沼泽",
+			Title = "迷雾泥沼",
 			Index = 2,
 			PriceToPlay = LootProfile.Create("lootCoin", 4000),
 			PricePlayIncrement = 400,

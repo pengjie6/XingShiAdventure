@@ -29,35 +29,35 @@ public class LootConfigs : Configs<LootConfigs>
 		_configs["lootCoin"] = new LootConfig
 		{
 			Id = "lootCoin",
-			Title = "金币",
+			Title = "捏捏币",
 			LootType = LootType.currencySoft,
 			MaxCapacity = 999999
 		};
 		_configs["lootRuby"] = new LootConfig
 		{
 			Id = "lootRuby",
-			Title = "红宝石",
+			Title = "赤玉珠",
 			LootType = LootType.currencyHard,
 			MaxCapacity = 999999
 		};
 		_configs["lootLife"] = new LootConfig
 		{
 			Id = "lootLife",
-			Title = "生命",
+			Title = "续命丹",
 			LootType = LootType.currencySoft,
 			MaxCapacity = 9999
 		};
 		_configs["lootKey"] = new LootConfig
 		{
 			Id = "lootKey",
-			Title = "钥匙",
+			Title = "玄铁钥",
 			LootType = LootType.currencySoft,
 			MaxCapacity = 999
 		};
 		_configs["lootItemBomb"] = new LootConfig
 		{
 			Id = "lootItemBomb",
-			Title = "炸弹",
+			Title = "震天炮",
 			LootType = LootType.currentItem,
 			MaxCapacity = 10
 		};
