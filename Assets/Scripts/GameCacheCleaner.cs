@@ -21,7 +21,7 @@ public static class GameCacheCleaner
     /// <summary>存档类：等级、英雄、武器、宝箱、图鉴、限购次数等</summary>
     public static readonly string[] SaveKeys = { ProfileKey, "data", "hash", "version" };
 
-    /// <summary>进度类：每日免费红宝石、广告计数、上次所在世界页</summary>
+    /// <summary>进度类：每日免费琥珀珠、广告计数、上次所在秘境页</summary>
     public static readonly string[] ProgressKeys = { "FreeRubiesKey", "AdsWatchedKey", "PageName" };
 
     /// <summary>账号类：PlayFab 登录缓存</summary>
@@ -57,7 +57,7 @@ public static class GameCacheCleaner
     public static void ClearDailyReward()
     {
         DeleteKeys(new[] { "FreeRubiesKey", "AdsWatchedKey" });
-        Debug.Log("[缓存] 已重置每日免费红宝石与广告计数");
+        Debug.Log("[缓存] 已重置每日免费琥珀珠与广告计数");
     }
 
     /// <summary>只清 PlayFab 登录缓存（换号测试用）</summary>

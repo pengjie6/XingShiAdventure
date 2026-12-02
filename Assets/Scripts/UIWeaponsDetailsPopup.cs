@@ -247,7 +247,7 @@ public class UIWeaponsDetailsPopup : UIMenuPopup
 			if (_weaponData.CardObjectiveReached)
 			{
 				_buttonUpgrade.interactable = CanAfford();
-				_buttonUpgrade.SetDisabledExplanation("金币不足！");
+				_buttonUpgrade.SetDisabledExplanation("果核不足！");
 			}
 		}
 		_damageBonusText.color = ((!CanUpgrade()) ? "#C6AA94FF".ToColor() : "#FF4364FF".ToColor());

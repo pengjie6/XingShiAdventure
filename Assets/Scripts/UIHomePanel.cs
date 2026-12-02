@@ -481,7 +481,7 @@ public class UIHomePanel : UIMenu
 		else
 		{
 			_playButton.interactable = false;
-			_playButton.SetDisabledExplanation("需要先解锁之前的世界");
+			_playButton.SetDisabledExplanation("需要先解锁之前的秘境");
 		}
 	}
 

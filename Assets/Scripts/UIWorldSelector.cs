@@ -65,7 +65,7 @@ public class UIWorldSelector : MonoBehaviour
 	}
 
 	/// <summary>
-	/// 关闭左右滑动翻页，翻页只保留页面里的「下一世界」按钮。
+	/// 关闭左右滑动翻页，翻页只保留页面里的「下一秘境」按钮。
 	///
 	/// 这里禁用的是同物体上的 ScrollRect 组件，而不是 HorizontalScrollSnap：
 	/// 拖拽、惯性、滚轮全部由 ScrollRect 处理，禁用后它不再接收任何输入事件；
@@ -239,10 +239,10 @@ public class UIWorldSelector : MonoBehaviour
 	private float _lastPageChangeTime = -1f;
 
 	/// <summary>
-	/// 「下一世界」按钮的点击入口。
+	/// 「下一秘境」按钮的点击入口。
 	/// 不使用 HorizontalScrollSnap.NextScreen()：它依赖内部 _lerp 状态，
 	/// 过渡进行中调用会被静默忽略（表现为"点了没反应"），
-	/// 这里改为按世界序号显式跳转，并对边界做判断。
+	/// 这里改为按秘境序号显式跳转，并对边界做判断。
 	/// </summary>
 	private void GoToNextWorldPage()
 	{
@@ -250,7 +250,7 @@ public class UIWorldSelector : MonoBehaviour
 	}
 
 	/// <summary>
-	/// 「上一世界」按钮的点击入口。滑动翻页已关闭，这是唯一的后退方式。
+	/// 「上一秘境」按钮的点击入口。滑动翻页已关闭，这是唯一的后退方式。
 	/// </summary>
 	private void GoToPreviousWorldPage()
 	{
@@ -262,7 +262,7 @@ public class UIWorldSelector : MonoBehaviour
 	///
 	/// 不用 _pages 的下标直接加减：_pages 的顺序来自
 	/// MonoSingleton&lt;WorldConfigs&gt;.GetAllConfigs()，那是 Dictionary.Values，
-	/// 顺序不保证等于 Index 顺序。所以先按 Index 找到目标世界配置，
+	/// 顺序不保证等于 Index 顺序。所以先按 Index 找到目标秘境配置，
 	/// 再用 WorldId 反查页面下标。
 	/// </summary>
 	private void NavigateToWorldIndex(int worldIndex)

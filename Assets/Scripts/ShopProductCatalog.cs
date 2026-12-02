@@ -4,7 +4,7 @@ public static class ShopProductCatalog
 {
     public const string WatchVideoRubiesProductId = "productRubiesVideo";
 
-    // 说明：抖音小游戏没有内购通道，原来走 IAP 的红宝石礼包现在只能展示价格文本（PriceText），
+    // 说明：抖音小游戏没有内购通道，原来走 IAP 的琥珀珠礼包现在只能展示价格文本（PriceText），
     // 实际购买逻辑在 UIShopPanel.OnProductClicked 里走游戏内货币/广告，不再调起商店。
     private static Dictionary<string, ShopProductConfig> _products = new Dictionary<string, ShopProductConfig>
     {

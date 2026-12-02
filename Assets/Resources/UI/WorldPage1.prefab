@@ -2427,7 +2427,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u4E0B\u4E00\u4E16\u754C\uFF01"
+  m_text: "\u4E0B\u4E00\u79D8\u5883\uFF01"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 905d0ab7bafcdc887e23f6102826ccfd, type: 2}
@@ -3145,7 +3145,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u9700\u8981\u5148\u89E3\u9501\u4E4B\u524D\u7684\u4E16\u754C\u624D\u80FD\u8FDB\u5165\u3002"
+  m_text: "\u9700\u8981\u5148\u89E3\u9501\u4E4B\u524D\u7684\u79D8\u5883\u624D\u80FD\u8FDB\u5165\u3002"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 217afffc15f85ce65e2ccddac00d1352, type: 2}
@@ -3348,7 +3348,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u7528\u94C1\u9524\u51FB\u674030\u53EA\u602A\u7269\u3002"
+  m_text: "\u7528\u6728\u69CC\u51FB\u674030\u53EA\u602A\u7269\u3002"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 217afffc15f85ce65e2ccddac00d1352, type: 2}
@@ -3539,7 +3539,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u4E16\u754C 2 - \u5730\u7262"
+  m_text: "\u79D8\u5883 2 - \u5730\u7262"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: f3bf78da20b59e52b24e300ef0af93b5, type: 2}
@@ -3706,7 +3706,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u7528\u94C1\u9524\u51FB\u674030\u53EA\u602A\u7269\u3002"
+  m_text: "\u7528\u6728\u69CC\u51FB\u674030\u53EA\u602A\u7269\u3002"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 217afffc15f85ce65e2ccddac00d1352, type: 2}
@@ -3888,7 +3888,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u5B8C\u6210\u8FD9\u4E9B\u4EFB\u52A1\u5373\u53EF\u89E3\u9501\u4E0B\u4E00\u4E16\u754C\uFF01"
+  m_text: "\u5B8C\u6210\u8FD9\u4E9B\u4EFB\u52A1\u5373\u53EF\u89E3\u9501\u4E0B\u4E00\u79D8\u5883\uFF01"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 217afffc15f85ce65e2ccddac00d1352, type: 2}

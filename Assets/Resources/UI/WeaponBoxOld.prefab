@@ -2416,7 +2416,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u94C1\u9524"
+  m_text: "\u6728\u69CC"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: f3bf78da20b59e52b24e300ef0af93b5, type: 2}

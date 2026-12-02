@@ -103,7 +103,7 @@ public class UIShopPanelBoxChest : MonoBehaviour
 		if (price.IsValid())
 		{
 			Button.interactable = App.Instance.Player.LootManager.CanAfford(price.LootId, price.Amount);
-			Button.SetDisabledExplanation("红宝石不足");
+			Button.SetDisabledExplanation("琥珀珠不足");
 		}
 	}
 

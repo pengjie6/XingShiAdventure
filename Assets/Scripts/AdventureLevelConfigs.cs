@@ -37,105 +37,105 @@ public class AdventureLevelConfigs : Configs<AdventureLevelConfigs>
 		{
 			Id = "w00L00",
 			WorldId = "w00",
-			Title = "第1关",
+			Title = "试炼1",
 			Index = 0
 		};
 		_configs["w00L01"] = new AdventureLevelConfig
 		{
 			Id = "w00L01",
 			WorldId = "w00",
-			Title = "第2关",
+			Title = "试炼2",
 			Index = 1
 		};
 		_configs["w00L02"] = new AdventureLevelConfig
 		{
 			Id = "w00L02",
 			WorldId = "w00",
-			Title = "第3关",
+			Title = "试炼3",
 			Index = 2
 		};
 		_configs["w00L03"] = new AdventureLevelConfig
 		{
 			Id = "w00L03",
 			WorldId = "w00",
-			Title = "第4关",
+			Title = "试炼4",
 			Index = 3
 		};
 		_configs["w00L04"] = new AdventureLevelConfig
 		{
 			Id = "w00L04",
 			WorldId = "w00",
-			Title = "第5关",
+			Title = "试炼5",
 			Index = 4
 		};
 		_configs["w00L05"] = new AdventureLevelConfig
 		{
 			Id = "w00L05",
 			WorldId = "w00",
-			Title = "第6关",
+			Title = "试炼6",
 			Index = 5
 		};
 		_configs["w00L06"] = new AdventureLevelConfig
 		{
 			Id = "w00L06",
 			WorldId = "w00",
-			Title = "第7关",
+			Title = "试炼7",
 			Index = 6
 		};
 		_configs["w00L07"] = new AdventureLevelConfig
 		{
 			Id = "w00L07",
 			WorldId = "w00",
-			Title = "第8关",
+			Title = "试炼8",
 			Index = 7
 		};
 		_configs["w00L08"] = new AdventureLevelConfig
 		{
 			Id = "w00L08",
 			WorldId = "w00",
-			Title = "第9关",
+			Title = "试炼9",
 			Index = 8
 		};
 		_configs["w00L09"] = new AdventureLevelConfig
 		{
 			Id = "w00L09",
 			WorldId = "w00",
-			Title = "第10关",
+			Title = "试炼10",
 			Index = 9
 		};
 		_configs["w00L10"] = new AdventureLevelConfig
 		{
 			Id = "w00L10",
 			WorldId = "w00",
-			Title = "第11关",
+			Title = "试炼11",
 			Index = 10
 		};
 		_configs["w00L11"] = new AdventureLevelConfig
 		{
 			Id = "w00L11",
 			WorldId = "w00",
-			Title = "第12关",
+			Title = "试炼12",
 			Index = 11
 		};
 		_configs["w00L12"] = new AdventureLevelConfig
 		{
 			Id = "w00L12",
 			WorldId = "w00",
-			Title = "第13关",
+			Title = "试炼13",
 			Index = 12
 		};
 		_configs["w00L13"] = new AdventureLevelConfig
 		{
 			Id = "w00L13",
 			WorldId = "w00",
-			Title = "第14关",
+			Title = "试炼14",
 			Index = 13
 		};
 		_configs["w00L14"] = new AdventureLevelConfig
 		{
 			Id = "w00L14",
 			WorldId = "w00",
-			Title = "第15关",
+			Title = "试炼15",
 			Index = 14
 		};
 		_configs["w00L00"].Waves = new List<WaveConfig>
@@ -507,105 +507,105 @@ public class AdventureLevelConfigs : Configs<AdventureLevelConfigs>
 		{
 			Id = "w01L00",
 			WorldId = "w01",
-			Title = "第1关",
+			Title = "试炼1",
 			Index = 0
 		};
 		_configs["w01L01"] = new AdventureLevelConfig
 		{
 			Id = "w01L01",
 			WorldId = "w01",
-			Title = "第2关",
+			Title = "试炼2",
 			Index = 1
 		};
 		_configs["w01L02"] = new AdventureLevelConfig
 		{
 			Id = "w01L02",
 			WorldId = "w01",
-			Title = "第3关",
+			Title = "试炼3",
 			Index = 2
 		};
 		_configs["w01L03"] = new AdventureLevelConfig
 		{
 			Id = "w01L03",
 			WorldId = "w01",
-			Title = "第4关",
+			Title = "试炼4",
 			Index = 3
 		};
 		_configs["w01L04"] = new AdventureLevelConfig
 		{
 			Id = "w01L04",
 			WorldId = "w01",
-			Title = "第5关",
+			Title = "试炼5",
 			Index = 4
 		};
 		_configs["w01L05"] = new AdventureLevelConfig
 		{
 			Id = "w01L05",
 			WorldId = "w01",
-			Title = "第6关",
+			Title = "试炼6",
 			Index = 5
 		};
 		_configs["w01L06"] = new AdventureLevelConfig
 		{
 			Id = "w01L06",
 			WorldId = "w01",
-			Title = "第7关",
+			Title = "试炼7",
 			Index = 6
 		};
 		_configs["w01L07"] = new AdventureLevelConfig
 		{
 			Id = "w01L07",
 			WorldId = "w01",
-			Title = "第8关",
+			Title = "试炼8",
 			Index = 7
 		};
 		_configs["w01L08"] = new AdventureLevelConfig
 		{
 			Id = "w01L08",
 			WorldId = "w01",
-			Title = "第9关",
+			Title = "试炼9",
 			Index = 8
 		};
 		_configs["w01L09"] = new AdventureLevelConfig
 		{
 			Id = "w01L09",
 			WorldId = "w01",
-			Title = "第10关",
+			Title = "试炼10",
 			Index = 9
 		};
 		_configs["w01L10"] = new AdventureLevelConfig
 		{
 			Id = "w01L10",
 			WorldId = "w01",
-			Title = "第11关",
+			Title = "试炼11",
 			Index = 10
 		};
 		_configs["w01L11"] = new AdventureLevelConfig
 		{
 			Id = "w01L11",
 			WorldId = "w01",
-			Title = "第12关",
+			Title = "试炼12",
 			Index = 11
 		};
 		_configs["w01L12"] = new AdventureLevelConfig
 		{
 			Id = "w01L12",
 			WorldId = "w01",
-			Title = "第13关",
+			Title = "试炼13",
 			Index = 12
 		};
 		_configs["w01L13"] = new AdventureLevelConfig
 		{
 			Id = "w01L13",
 			WorldId = "w01",
-			Title = "第14关",
+			Title = "试炼14",
 			Index = 13
 		};
 		_configs["w01L14"] = new AdventureLevelConfig
 		{
 			Id = "w01L14",
 			WorldId = "w01",
-			Title = "第15关",
+			Title = "试炼15",
 			Index = 14
 		};
 		_configs["w01L00"].Waves = new List<WaveConfig>
@@ -1017,105 +1017,105 @@ public class AdventureLevelConfigs : Configs<AdventureLevelConfigs>
 		{
 			Id = "w02L00",
 			WorldId = "w02",
-			Title = "第1关",
+			Title = "试炼1",
 			Index = 0
 		};
 		_configs["w02L01"] = new AdventureLevelConfig
 		{
 			Id = "w02L01",
 			WorldId = "w02",
-			Title = "第2关",
+			Title = "试炼2",
 			Index = 1
 		};
 		_configs["w02L02"] = new AdventureLevelConfig
 		{
 			Id = "w02L02",
 			WorldId = "w02",
-			Title = "第3关",
+			Title = "试炼3",
 			Index = 2
 		};
 		_configs["w02L03"] = new AdventureLevelConfig
 		{
 			Id = "w02L03",
 			WorldId = "w02",
-			Title = "第4关",
+			Title = "试炼4",
 			Index = 3
 		};
 		_configs["w02L04"] = new AdventureLevelConfig
 		{
 			Id = "w02L04",
 			WorldId = "w02",
-			Title = "第5关",
+			Title = "试炼5",
 			Index = 4
 		};
 		_configs["w02L05"] = new AdventureLevelConfig
 		{
 			Id = "w02L05",
 			WorldId = "w02",
-			Title = "第6关",
+			Title = "试炼6",
 			Index = 5
 		};
 		_configs["w02L06"] = new AdventureLevelConfig
 		{
 			Id = "w02L06",
 			WorldId = "w02",
-			Title = "第7关",
+			Title = "试炼7",
 			Index = 6
 		};
 		_configs["w02L07"] = new AdventureLevelConfig
 		{
 			Id = "w02L07",
 			WorldId = "w02",
-			Title = "第8关",
+			Title = "试炼8",
 			Index = 7
 		};
 		_configs["w02L08"] = new AdventureLevelConfig
 		{
 			Id = "w02L08",
 			WorldId = "w02",
-			Title = "第9关",
+			Title = "试炼9",
 			Index = 8
 		};
 		_configs["w02L09"] = new AdventureLevelConfig
 		{
 			Id = "w02L09",
 			WorldId = "w02",
-			Title = "第10关",
+			Title = "试炼10",
 			Index = 9
 		};
 		_configs["w02L10"] = new AdventureLevelConfig
 		{
 			Id = "w02L10",
 			WorldId = "w02",
-			Title = "第11关",
+			Title = "试炼11",
 			Index = 10
 		};
 		_configs["w02L11"] = new AdventureLevelConfig
 		{
 			Id = "w02L11",
 			WorldId = "w02",
-			Title = "第12关",
+			Title = "试炼12",
 			Index = 11
 		};
 		_configs["w02L12"] = new AdventureLevelConfig
 		{
 			Id = "w02L12",
 			WorldId = "w02",
-			Title = "第13关",
+			Title = "试炼13",
 			Index = 12
 		};
 		_configs["w02L13"] = new AdventureLevelConfig
 		{
 			Id = "w02L13",
 			WorldId = "w02",
-			Title = "第14关",
+			Title = "试炼14",
 			Index = 13
 		};
 		_configs["w02L14"] = new AdventureLevelConfig
 		{
 			Id = "w02L14",
 			WorldId = "w02",
-			Title = "第15关",
+			Title = "试炼15",
 			Index = 14
 		};
 		_configs["w02L00"].Waves = new List<WaveConfig>

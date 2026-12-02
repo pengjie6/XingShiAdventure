@@ -190,7 +190,7 @@ public class UIGameWeapon : MonoBehaviour
 		{
 			_repairButton.transform.Find("PriceText").GetComponent<TextMeshProUGUI>().text = InlineSprites.GetLootInlineSprite("lootRuby") + _weaponData.GetRepairPriceAmount();
 			_repairButton.interactable = App.Instance.Player.LootManager.CanAfford("lootRuby", _weaponData.GetRepairPriceAmount());
-			_repairButton.SetDisabledExplanation("金币不足");
+			_repairButton.SetDisabledExplanation("果核不足");
 		}
 	}
 

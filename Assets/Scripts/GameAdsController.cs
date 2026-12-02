@@ -39,7 +39,7 @@ public class GameAdsController : MonoSingleton<GameAdsController>
 
     /// <summary>
     /// 抖音激励视频是「点击时才创建并 Show」，没有独立的预加载就绪状态。
-    /// 这里固定返回 true，让「看广告得金币」的宝箱按钮始终显示；
+    /// 这里固定返回 true，让「看广告得果核」的宝箱按钮始终显示；
     /// 真的拉不起来时 PlayRewardedVideo 会走 OnVideoPlayFailed 弹「暂无广告」。
     /// </summary>
     public bool AreRewardedVideoReady()
@@ -239,7 +239,7 @@ public class GameAdsController : MonoSingleton<GameAdsController>
         }
 
         // 奖励配置在 RewardConfigs / ChestConfigs 里按「reward + 广告位」的命名注册，
-        // 例如 rewardFreeCoins（金币，按博物馆产出浮动）和 rewardFreeRubies（红宝石）。
+        // 例如 rewardFreeCoins（果核，按博物馆产出浮动）和 rewardFreeRubies（琥珀珠）。
         List<Reward> rewards = new List<Reward>();
         Reward reward = null;
         int index = 1;
@@ -252,7 +252,7 @@ public class GameAdsController : MonoSingleton<GameAdsController>
                 CurrencyReason currencyReason = Enum.TryParse("adsReward" + placement, CurrencyReason.unknown);
                 if (currencyReason == CurrencyReason.unknown && placement == GameAdsPlacement.FreeCoins)
                 {
-                    // 枚举里没有 adsRewardFreeCoins，金币宝箱统一记到 adsRewardFreeChest 下
+                    // 枚举里没有 adsRewardFreeCoins，果核宝箱统一记到 adsRewardFreeChest 下
                     currencyReason = CurrencyReason.adsRewardFreeChest;
                 }
                 App.Instance.Player.RewardManager.Redeem(reward, currencyReason);

@@ -218,7 +218,7 @@ public class UIHeroDetailsPopup : UIMenuPopup
 			if (_heroData.CardObjectiveReached)
 			{
 				_buttonUpgrade.interactable = CanAfford();
-				_buttonUpgrade.SetDisabledExplanation("金币不足！");
+				_buttonUpgrade.SetDisabledExplanation("果核不足！");
 			}
 		}
 		_hpBonusText.color = ((!CanUpgrade()) ? "#C6AA94FF".ToColor() : "#FF4364FF".ToColor());

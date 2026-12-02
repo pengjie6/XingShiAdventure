@@ -13,7 +13,7 @@ public class Btn_Share : MonoBehaviour
                 if (isSuccess)
                 {
                     Debug.Log("分享成功");
-                    // 可添加分享成功的奖励逻辑（如发放金币）
+                    // 可添加分享成功的奖励逻辑（如发放果核）
                 }
                 else
                 {

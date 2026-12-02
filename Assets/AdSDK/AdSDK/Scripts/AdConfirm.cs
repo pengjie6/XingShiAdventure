@@ -13,7 +13,7 @@ public class AdConfirm : MonoBehaviour
     [SerializeField] private Button btnConfirm;
     private Action onCompleted;
 
-    [Header("没有传入回调时发放的默认奖励（金币）")]
+    [Header("没有传入回调时发放的默认奖励（果核）")]
     [Tooltip("弹窗上写的是「看广告获得奖励 100」，jiliBtn 走 Show(null) 打开时就用这个数量兜底。")]
     [SerializeField] private int defaultCoinsReward = 100;
 
@@ -108,9 +108,9 @@ public class AdConfirm : MonoBehaviour
     }
 
     /// <summary>
-    /// 没有外部回调时发放默认金币奖励。
+    /// 没有外部回调时发放默认果核奖励。
     /// 主界面 jiliBtn 走的是 AdConfirm.Show(null)，只想要「看广告换奖励」，
-    /// 这里按弹窗上写的「添加金币 100」兜底发放，避免看完广告什么都拿不到。
+    /// 这里按弹窗上写的「添加果核 100」兜底发放，避免看完广告什么都拿不到。
     /// </summary>
     private void GiveDefaultReward()
     {
@@ -126,8 +126,8 @@ public class AdConfirm : MonoBehaviour
         }
 
         App.Instance.Player.LootManager.Add("lootCoin", defaultCoinsReward, CurrencyReason.adsRewardFreeChest);
-        App.Instance.MenuEvents.OnTextOverlayRequested("+" + defaultCoinsReward + " 金币", new Vector3(0f, 300f, 0f));
-        Debug.Log("[广告] 已发放默认奖励：" + defaultCoinsReward + " 金币");
+        App.Instance.MenuEvents.OnTextOverlayRequested("+" + defaultCoinsReward + " 果核", new Vector3(0f, 300f, 0f));
+        Debug.Log("[广告] 已发放默认奖励：" + defaultCoinsReward + " 果核");
     }
 
     private void OnAdError(string errorMessage)

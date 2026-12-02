@@ -70,10 +70,10 @@ public class UIMenuGameOverContinue : UIMenuPopup
 		LootProfile continuePrice = _gameOverManager.GetContinuePrice();
 		string lootInlineSprite = InlineSprites.GetLootInlineSprite(continuePrice.LootId);
 		_priceText.text = $"{continuePrice.Amount}{lootInlineSprite} 继续";
-		_descriptionText.text = $"英雄生命: +{25}%";
+		_descriptionText.text = $"英雄气血: +{25}%";
 		bool interactable = App.Instance.Player.LootManager.CanAfford(continuePrice.LootId, continuePrice.Amount);
 		_purchaseContinueButton.interactable = interactable;
-		_purchaseContinueButton.SetDisabledExplanation("红宝石不足");
+		_purchaseContinueButton.SetDisabledExplanation("琥珀珠不足");
 		base.OnPush();
 	}
 

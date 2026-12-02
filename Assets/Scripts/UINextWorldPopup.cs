@@ -55,7 +55,7 @@ public class UINextWorldPopup : UIMenuPopup
 			return;
 		}
 		_worldToUnlock = world;
-		_titleText.text = $"世界 {_worldToUnlock.Config.Index + 1} - {_worldToUnlock.Config.Title}";
+		_titleText.text = $"秘境 {_worldToUnlock.Config.Index + 1} - {_worldToUnlock.Config.Title}";
 		UpdateMainBox();
 		Mission mission = world.UnlockMissions[0];
 		_mission1Slider.DOValue(mission.Progress01, 0f);

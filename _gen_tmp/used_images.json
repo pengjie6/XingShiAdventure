@@ -1,0 +1,1242 @@
+{
+ "Assets/AdSDK/AdSDK/Resources/close (2).png": [
+  "Assets/AdSDK/AdSDK/Resources/cebianPanel.prefab"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/ima1.png": [
+  "Assets/AdSDK/AdSDK/Resources/cebianPanel.prefab"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/ima2.png": [
+  "Assets/AdSDK/AdSDK/Resources/cebianPanel.prefab"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/ui_coin.png": [
+  "Assets/AdSDK/AdSDK/Resources/AdConfirm.prefab",
+  "Assets/AdSDK/AdSDK/Resources/AdSliderBar.prefab"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/ui_upgrades_frame.png": [
+  "Assets/AdSDK/AdSDK/Resources/AdSliderBar.prefab"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/vd (2).png": [
+  "Assets/AdSDK/AdSDK/Resources/AdConfirm.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/×.png": [
+  "Assets/AdSDK/AdSDK/Resources/AdSliderBar.prefab"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/侧边栏底板.png": [
+  "Assets/AdSDK/AdSDK/Resources/cebianPanel.prefab"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/微信图片_20261118153741_119_87.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/微信图片_20261118153746_120_87.png": [
+  "Assets/AdSDK/AdSDK/Resources/AdConfirm.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/按钮.png": [
+  "Assets/AdSDK/AdSDK/Resources/AdConfirm.prefab",
+  "Assets/AdSDK/AdSDK/Resources/cebianPanel.prefab"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/闯越奇境解锁征途cbl.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/AdSDK/AdSDK/Resources/领取按钮.png": [
+  "Assets/AdSDK/AdSDK/Resources/AdConfirm.prefab"
+ ],
+ "Assets/Images/CFXM3_T_SmokePuff.png": [
+  "Assets/Materials/CFXM3_SmokePuff ADDSOFT.mat"
+ ],
+ "Assets/Images/CFXM_T_Anim4_RoundedLines.png": [
+  "Assets/Materials/CFXM_Anim_Poof_Add.mat"
+ ],
+ "Assets/Images/CFXM_T_Ripple.png": [
+  "Assets/Materials/CFXM_Ripple_AddSoft.mat"
+ ],
+ "Assets/Images/CFXM_T_Smoke_4Frames.png": [
+  "Assets/Materials/CFXM_Smoke_4frms.mat"
+ ],
+ "Assets/Images/EmojiOne.png": [
+  "Assets/Materials/TextMeshPro_Sprite_d1.mat",
+  "Assets/Resources/sprite assets/EmojiOne.asset"
+ ],
+ "Assets/Images/LiberationSans SDF Atlas.png": [
+  "Assets/Materials/LiberationSans SDF Material.mat",
+  "Assets/Resources/fonts & materials/LiberationSans SDF - Drop Shadow.mat",
+  "Assets/Resources/fonts & materials/LiberationSans SDF - Outline.mat",
+  "Assets/Resources/fonts & materials/LiberationSans SDF.asset"
+ ],
+ "Assets/Images/coinFx.png": [
+  "Assets/Materials/coinMat.mat"
+ ],
+ "Assets/Images/delete.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Images/dots.png": [
+  "Assets/Materials/Line.mat",
+  "Assets/Materials/LineDots.mat"
+ ],
+ "Assets/Images/gaLogo.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Images/game.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Images/home.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Images/info.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Images/instrument.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Images/question.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Images/shining_star.png": [
+  "Assets/Materials/starMat.mat"
+ ],
+ "Assets/Images/shining_star2.png": [
+  "Assets/Materials/star2Mat.mat"
+ ],
+ "Assets/Images/update_orange.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Images/user.png": [
+  "Assets/Resources/gameanalytics/Settings.asset"
+ ],
+ "Assets/Resources/UI/UI_chest_ico.png": [
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab"
+ ],
+ "Assets/Resources/UI/UI_reward_hero00.png": [
+  "Assets/Resources/UI/RewardsPanel.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/UI/UI_shop_chest03.png": [
+  "Assets/Resources/UI/ShopChestBox.prefab"
+ ],
+ "Assets/Resources/UI/UI_weaponStatusClock.png": [
+  "Assets/Resources/UI/WorldPage.prefab"
+ ],
+ "Assets/Resources/UI/UI_weaponStatusOverlay.png": [
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/UI/UI_weaponStatusRepair.png": [
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/UI/UI_weaponStatusUpgrade.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/UI/btn_red.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/UI/btn_selection.png": [
+  "Assets/Resources/UI/AdsPanel.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/UI/chestAds.png": [
+  "Assets/Resources/UI/WorldPage.prefab"
+ ],
+ "Assets/Resources/UI/play_button.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/UI/shopProductRubies5.png": [
+  "Assets/Resources/UI/ShopBox.prefab"
+ ],
+ "Assets/Resources/fonts & materials/ARIALBD NumbersSymbols SDF Atlas.png": [
+  "Assets/Resources/fonts & materials/ARIALBD NumbersSymbols SDF Material.mat",
+  "Assets/Resources/fonts & materials/ARIALBD NumbersSymbols SDF.asset"
+ ],
+ "Assets/Resources/fonts & materials/DroidSansFallback SDF Atlas.png": [
+  "Assets/Resources/fonts & materials/DroidSans SDF - BigOutline.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - BigOutlineBlack.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - BigOutlineInner.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - BigOutlineShadow.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - Button.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - Damage.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - Default.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - DropShadow.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - Healing.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - Negative.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - NoOutline.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - Paragraph.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF - Title.mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF Material (Numbers).mat",
+  "Assets/Resources/fonts & materials/DroidSans SDF Material.mat",
+  "Assets/Resources/fonts & materials/DroidSansFallback SDF.asset"
+ ],
+ "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF Atlas.png": [
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - BigOutline.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - BigOutlineBlack.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - BigOutlineInner.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - BigOutlineShadow.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - Button.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - Damage.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - Default.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - DropShadow.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - Healing.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - Negative.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - NoOutline.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - Paragraph.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF - Title.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF Material.mat",
+  "Assets/Resources/fonts & materials/FiraSansExtraCondensed-ExtraBold SDF.asset"
+ ],
+ "Assets/Resources/heroes/UI_hero00.png": [
+  "Assets/Resources/UI/HeroBox.prefab"
+ ],
+ "Assets/Resources/monsters/mushroom.png": [
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/UIMonsterCard.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/sprite assets/InlineSpriteAtlas.png": [
+  "Assets/Materials/TextMeshPro_Sprite.mat",
+  "Assets/Resources/sprite assets/InlineSpriteAtlas.asset"
+ ],
+ "Assets/Resources/sprite assets/InlineSpriteAtlas_0.png": [
+  "Assets/Resources/sprite assets/InlineSpriteAtlas.asset"
+ ],
+ "Assets/Resources/sprite assets/InlineSpriteAtlas_1.png": [
+  "Assets/Resources/sprite assets/InlineSpriteAtlas.asset"
+ ],
+ "Assets/Resources/sprite assets/InlineSpriteAtlas_2.png": [
+  "Assets/Resources/sprite assets/InlineSpriteAtlas.asset"
+ ],
+ "Assets/Resources/sprite assets/InlineSpriteAtlas_3.png": [
+  "Assets/Resources/sprite assets/InlineSpriteAtlas.asset"
+ ],
+ "Assets/Resources/weapons/weapon01/UI_w_weapon01.png": [
+  "Assets/Resources/UI/WeaponBoxOld.prefab",
+  "Assets/Resources/weapons/weapon01/weapon01.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/weapons/weapon01/UI_w_weapon01_broken.png": [
+  "Assets/Resources/weapons/weapon01/weapon01.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/weapons/weapon01/target-shape_weapon01.png": [
+  "Assets/Resources/UI/WeaponBoxOld.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/weapons/weapon01/weapon01.png": [
+  "Assets/Resources/weapons/weapon01/weapon01.prefab"
+ ],
+ "Assets/Resources/weapons/weapon01/weapon01Shape.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/weapons/weapon01/weapon01.prefab"
+ ],
+ "Assets/Resources/weapons/weapon01/weapon01b.png": [
+  "Assets/Resources/weapons/weapon01/weapon01.prefab"
+ ],
+ "Assets/Resources/weapons/weapon02/UI_w_weapon02.png": [
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Resources/UI/WeaponBoxOld.prefab",
+  "Assets/Resources/weapons/weapon02/weapon02.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/weapons/weapon02/UI_w_weapon02_broken.png": [
+  "Assets/Resources/weapons/weapon02/weapon02.prefab"
+ ],
+ "Assets/Resources/weapons/weapon02/weapon02.png": [
+  "Assets/Resources/weapons/weapon02/weapon02.prefab"
+ ],
+ "Assets/Resources/weapons/weapon02/weapon02Shape.png": [
+  "Assets/Resources/weapons/weapon02/weapon02.prefab"
+ ],
+ "Assets/Resources/weapons/weapon02/weapon02b.png": [
+  "Assets/Resources/weapons/weapon02/weapon02.prefab"
+ ],
+ "Assets/Resources/weapons/weapon03/UI_w_weapon03.png": [
+  "Assets/Resources/weapons/weapon03/weapon03.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Resources/weapons/weapon03/UI_w_weapon03_broken.png": [
+  "Assets/Resources/weapons/weapon03/weapon03.prefab"
+ ],
+ "Assets/Resources/weapons/weapon03/weapon03.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/weapons/weapon03/weapon03.prefab"
+ ],
+ "Assets/Resources/weapons/weapon03/weapon03Shape.png": [
+  "Assets/Resources/weapons/weapon03/weapon03.prefab"
+ ],
+ "Assets/Resources/weapons/weapon03/weapon03b.png": [
+  "Assets/Resources/weapons/weapon03/weapon03.prefab"
+ ],
+ "Assets/Resources/weapons/weapon03/weapon03c.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/weapons/weapon03/weapon03.prefab"
+ ],
+ "Assets/Resources/weapons/weapon03/weapon03cb.png": [
+  "Assets/Resources/weapons/weapon03/weapon03.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04/UI_w_weapon04.png": [
+  "Assets/Resources/weapons/weapon04/weapon04.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04/UI_w_weapon04_broken.png": [
+  "Assets/Resources/weapons/weapon04/weapon04.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04/weapon04.png": [
+  "Assets/Resources/weapons/weapon04/weapon04.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04/weapon04Shape.png": [
+  "Assets/Resources/weapons/weapon04/weapon04.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04/weapon04b.png": [
+  "Assets/Resources/weapons/weapon04/weapon04.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04bomb/UI_w_weapon04Bomb.png": [
+  "Assets/Resources/weapons/weapon04bomb/weapon04Bomb.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04bomb/UI_w_weapon04Bomb_broken.png": [
+  "Assets/Resources/weapons/weapon04bomb/weapon04Bomb.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04bomb/weapon04Bomb.png": [
+  "Assets/Resources/weapons/weapon04bomb/weapon04Bomb.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04bomb/weapon04BombShape.png": [
+  "Assets/Resources/weapons/weapon04bomb/weapon04Bomb.prefab"
+ ],
+ "Assets/Resources/weapons/weapon04bomb/weapon04bBomb.png": [
+  "Assets/Resources/weapons/weapon04bomb/weapon04Bomb.prefab"
+ ],
+ "Assets/Resources/weapons/weapon05/UI_w_weapon05.png": [
+  "Assets/Resources/weapons/weapon05/weapon05.prefab"
+ ],
+ "Assets/Resources/weapons/weapon05/UI_w_weapon05_broken.png": [
+  "Assets/Resources/weapons/weapon05/weapon05.prefab"
+ ],
+ "Assets/Resources/weapons/weapon05/weapon05.png": [
+  "Assets/Resources/weapons/weapon05/weapon05.prefab"
+ ],
+ "Assets/Resources/weapons/weapon05/weapon05Shape.png": [
+  "Assets/Resources/weapons/weapon05/weapon05.prefab"
+ ],
+ "Assets/Resources/weapons/weapon05/weapon05b.png": [
+  "Assets/Resources/weapons/weapon05/weapon05.prefab"
+ ],
+ "Assets/Resources/weapons/weapon06/UI_w_weapon06.png": [
+  "Assets/Resources/weapons/weapon06/weapon06.prefab"
+ ],
+ "Assets/Resources/weapons/weapon06/UI_w_weapon06_broken.png": [
+  "Assets/Resources/weapons/weapon06/weapon06.prefab"
+ ],
+ "Assets/Resources/weapons/weapon06/weapon06.png": [
+  "Assets/Resources/weapons/weapon06/weapon06.prefab"
+ ],
+ "Assets/Resources/weapons/weapon06/weapon06Shape.png": [
+  "Assets/Resources/weapons/weapon06/weapon06.prefab"
+ ],
+ "Assets/Resources/weapons/weapon06/weapon06b.png": [
+  "Assets/Resources/weapons/weapon06/weapon06.prefab"
+ ],
+ "Assets/Resources/weapons/weapon07/UI_w_weapon07.png": [
+  "Assets/Resources/weapons/weapon07/weapon07.prefab"
+ ],
+ "Assets/Resources/weapons/weapon07/UI_w_weapon07_broken.png": [
+  "Assets/Resources/weapons/weapon07/weapon07.prefab"
+ ],
+ "Assets/Resources/weapons/weapon07/weapon07.png": [
+  "Assets/Resources/weapons/weapon07/weapon07.prefab"
+ ],
+ "Assets/Resources/weapons/weapon07/weapon07Shape.png": [
+  "Assets/Resources/weapons/weapon07/weapon07.prefab"
+ ],
+ "Assets/Resources/weapons/weapon07/weapon07b.png": [
+  "Assets/Resources/weapons/weapon07/weapon07.prefab"
+ ],
+ "Assets/Resources/weapons/weapon08/UI_w_weapon08.png": [
+  "Assets/Resources/weapons/weapon08/weapon08.prefab"
+ ],
+ "Assets/Resources/weapons/weapon08/UI_w_weapon08_broken.png": [
+  "Assets/Resources/weapons/weapon08/weapon08.prefab"
+ ],
+ "Assets/Resources/weapons/weapon08/weapon08.png": [
+  "Assets/Resources/weapons/weapon08/weapon08.prefab"
+ ],
+ "Assets/Resources/weapons/weapon08/weapon08Shape.png": [
+  "Assets/Resources/weapons/weapon08/weapon08.prefab"
+ ],
+ "Assets/Resources/weapons/weapon08/weapon08b.png": [
+  "Assets/Resources/weapons/weapon08/weapon08.prefab"
+ ],
+ "Assets/Resources/weapons/weapon09/UI_w_weapon09.png": [
+  "Assets/Resources/weapons/weapon09/weapon09.prefab"
+ ],
+ "Assets/Resources/weapons/weapon09/UI_w_weapon09_broken.png": [
+  "Assets/Resources/weapons/weapon09/weapon09.prefab"
+ ],
+ "Assets/Resources/weapons/weapon09/weapon09.png": [
+  "Assets/Resources/weapons/weapon09/weapon09.prefab"
+ ],
+ "Assets/Resources/weapons/weapon09/weapon09Shape.png": [
+  "Assets/Resources/weapons/weapon09/weapon09.prefab"
+ ],
+ "Assets/Resources/weapons/weapon09/weapon09_hit.png": [
+  "Assets/Resources/gamefx/FXProjectileLandWeapon09.prefab"
+ ],
+ "Assets/Resources/weapons/weapon09/weapon09b.png": [
+  "Assets/Resources/weapons/weapon09/weapon09.prefab"
+ ],
+ "Assets/Resources/world/bg_w00_menu.png": [
+  "Assets/Resources/UI/WorldPage1.prefab"
+ ],
+ "Assets/Sprites/Background.png": [
+  "Assets/Scenes/Boot.unity",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/Bomb.png": [
+  "Assets/Resources/mapobjects/BombObject.prefab"
+ ],
+ "Assets/Sprites/France.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/InputFieldBackground.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/KT_bar_bg.png": [
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Resources/UI/WeaponBoxOld.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/UI/WorldPage1.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/KT_bar_box.png": [
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/KT_bar_fill.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/SpiderAttack.png": [
+  "Assets/Resources/gamefx/FXAttackSpider.prefab"
+ ],
+ "Assets/Sprites/UI_ads_ico.png": [
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_btn_heroes.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_btn_shop.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_btn_weapons.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_bubble.png": [
+  "Assets/Resources/UI/UIQuestPopup.prefab"
+ ],
+ "Assets/Sprites/UI_cards_mini.png": [
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/ShopChestBox.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_chest_box.png": [
+  "Assets/Resources/UI/ShopChestBox.prefab"
+ ],
+ "Assets/Sprites/UI_lifebar.png": [
+  "Assets/Resources/BarHeroCanvas.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_lifebar_monster.png": [
+  "Assets/Resources/BarMonsterCanvas.prefab"
+ ],
+ "Assets/Sprites/UI_mini_arrow.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_mission_banner.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_pink_arrow.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_price_badge.png": [
+  "Assets/Resources/UI/ShopBox.prefab"
+ ],
+ "Assets/Sprites/UI_reward_questionmark.png": [
+  "Assets/Resources/UI/RewardsPanel.prefab"
+ ],
+ "Assets/Sprites/UI_round_counter.png": [
+  "Assets/Resources/BarMonsterCanvas.prefab"
+ ],
+ "Assets/Sprites/UI_surprise_ico.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_vignette.png": [
+  "Assets/Resources/UI/RewardsPanel.prefab",
+  "Assets/Resources/UI/ShopBox.prefab",
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_vignette_empty.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_weapon_attk_box.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_weapon_bg.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_weapon_empty.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_weapon_menu_bg.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/UI_weapon_selected_bg.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/United-Kingdom.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/acorn_attack.png": [
+  "Assets/Resources/characters/AcornSkin.prefab"
+ ],
+ "Assets/Sprites/acorn_hit01.png": [
+  "Assets/Resources/characters/AcornSkin.prefab"
+ ],
+ "Assets/Sprites/acorn_hit02.png": [
+  "Assets/Resources/characters/AcornSkin.prefab"
+ ],
+ "Assets/Sprites/acorn_idle.png": [
+  "Assets/Resources/characters/AcornSkin.prefab"
+ ],
+ "Assets/Sprites/acorn_jump.png": [
+  "Assets/Resources/characters/AcornSkin.prefab"
+ ],
+ "Assets/Sprites/attack_ico.png": [
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/bg_w00.png": [
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/world/w00.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/bg_w00_overlayBottom.png": [
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/world/w00.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/bg_w00_overlayTop.png": [
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/world/w00.prefab"
+ ],
+ "Assets/Sprites/bg_w01.png": [
+  "Assets/Resources/world/w01.prefab"
+ ],
+ "Assets/Sprites/bg_w01_overlayTop.png": [
+  "Assets/Resources/world/w01.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/bg_w02.png": [
+  "Assets/Resources/world/w02.prefab"
+ ],
+ "Assets/Sprites/bg_w02_overlayBottom.png": [
+  "Assets/Resources/world/w02.prefab"
+ ],
+ "Assets/Sprites/bg_w02_overlayTop.png": [
+  "Assets/Resources/world/w02.prefab"
+ ],
+ "Assets/Sprites/box.png": [
+  "Assets/Resources/UI/UIMonsterCard.prefab",
+  "Assets/Resources/UI/WeaponBoxOld.prefab",
+  "Assets/Resources/UI/WorldPage.prefab"
+ ],
+ "Assets/Sprites/boxWhite.png": [
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/RewardsPanel.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/box_header.png": [
+  "Assets/Resources/UI/WeaponBoxOld.prefab"
+ ],
+ "Assets/Sprites/box_shadow.png": [
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Resources/UI/WeaponBoxOld.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_blue_large.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_buy.png": [
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/NotEnoughLootPopup.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/UI/WorldPage1.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_buy_large.png": [
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/UI/WorldPage1.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_close.png": [
+  "Assets/Resources/UI/AdsPanel.prefab",
+  "Assets/Resources/UI/NoAdsAvailablePopup.prefab",
+  "Assets/Resources/UI/NotEnoughLootPopup.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Resources/UI/WelcomeBackPopup.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/UI/WorldPage1.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_disabled.png": [
+  "Assets/Resources/UI/AdsPanel.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/UI/WorldPage1.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_icon_battery.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_icon_music.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_icon_music_off.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_icon_sound.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_icon_sound_off.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_icon_twitter.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_options.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_pause.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/btn_upgrade.png": [
+  "Assets/Resources/UI/WeaponBoxOld.prefab"
+ ],
+ "Assets/Sprites/cards_item_boost.png": [
+  "Assets/Resources/loot/lootRewardBoost.prefab"
+ ],
+ "Assets/Sprites/cards_item_hero.png": [
+  "Assets/Resources/loot/lootRewardHero.prefab"
+ ],
+ "Assets/Sprites/cards_item_long.png": [
+  "Assets/Resources/loot/lootRewardWeaponLong.prefab"
+ ],
+ "Assets/Sprites/cards_item_medium.png": [
+  "Assets/Resources/loot/lootRewardWeaponMedium.prefab"
+ ],
+ "Assets/Sprites/cards_item_reward.png": [
+  "Assets/Resources/loot/lootReward.prefab"
+ ],
+ "Assets/Sprites/cards_item_short.png": [
+  "Assets/Resources/loot/lootRewardWeaponShort.prefab"
+ ],
+ "Assets/Sprites/chest_big_hit.png": [
+  "Assets/Resources/characters/ChestBigSkin.prefab"
+ ],
+ "Assets/Sprites/chest_big_idle.png": [
+  "Assets/Resources/characters/ChestBigSkin.prefab"
+ ],
+ "Assets/Sprites/chest_big_open.png": [
+  "Assets/Resources/characters/ChestBigSkin.prefab"
+ ],
+ "Assets/Sprites/chest_locked-idle.png": [
+  "Assets/Resources/characters/ChestLockedSkin.prefab"
+ ],
+ "Assets/Sprites/chest_medium_hit.png": [
+  "Assets/Resources/characters/ChestMediumSkin.prefab"
+ ],
+ "Assets/Sprites/chest_medium_idle.png": [
+  "Assets/Resources/characters/ChestMediumSkin.prefab"
+ ],
+ "Assets/Sprites/chest_medium_open.png": [
+  "Assets/Resources/characters/ChestMediumSkin.prefab"
+ ],
+ "Assets/Sprites/chest_pub_hit.png": [
+  "Assets/Resources/characters/ChestAdsSkin.prefab"
+ ],
+ "Assets/Sprites/chest_pub_idle.png": [
+  "Assets/Resources/characters/ChestAdsSkin.prefab",
+  "Assets/Resources/characters/ChestBigSkin.prefab"
+ ],
+ "Assets/Sprites/chest_pub_open.png": [
+  "Assets/Resources/characters/ChestAdsSkin.prefab"
+ ],
+ "Assets/Sprites/chest_pub_sleep.png": [
+  "Assets/Resources/characters/ChestAdsSkin.prefab"
+ ],
+ "Assets/Sprites/chest_small_hit.png": [
+  "Assets/Resources/characters/ChestSkin.prefab"
+ ],
+ "Assets/Sprites/chest_small_hit_d1.png": [
+  "Assets/Resources/characters/ChestSmallSkin.prefab"
+ ],
+ "Assets/Sprites/chest_small_idle.png": [
+  "Assets/Resources/characters/ChestSkin.prefab"
+ ],
+ "Assets/Sprites/chest_small_idle_d1.png": [
+  "Assets/Resources/characters/ChestSmallSkin.prefab"
+ ],
+ "Assets/Sprites/chest_small_open.png": [
+  "Assets/Resources/characters/ChestSmallSkin.prefab"
+ ],
+ "Assets/Sprites/coin_ico.png": [
+  "Assets/Resources/UI/UIMonsterCard.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/critical_anim01.png": [
+  "Assets/Resources/gamefx/FXStatusCritical.prefab"
+ ],
+ "Assets/Sprites/critical_hit04.png": [
+  "Assets/Resources/gamefx/FXHitImpactCritical.prefab"
+ ],
+ "Assets/Sprites/dragon_attack.png": [
+  "Assets/Resources/characters/DragonSkin.prefab"
+ ],
+ "Assets/Sprites/dragon_hit01.png": [
+  "Assets/Resources/characters/DragonSkin.prefab"
+ ],
+ "Assets/Sprites/dragon_hit02.png": [
+  "Assets/Resources/characters/DragonSkin.prefab"
+ ],
+ "Assets/Sprites/dragon_idle.png": [
+  "Assets/Resources/characters/DragonSkin.prefab"
+ ],
+ "Assets/Sprites/dragon_jump.png": [
+  "Assets/Resources/characters/DragonSkin.prefab"
+ ],
+ "Assets/Sprites/exclamation_mark01.png": [
+  "Assets/Resources/Character.prefab"
+ ],
+ "Assets/Sprites/explosion0001.png": [
+  "Assets/Resources/gamefx/FXBombExplosion.prefab"
+ ],
+ "Assets/Sprites/eye_attack01.png": [
+  "Assets/Resources/characters/EyeSkin.prefab"
+ ],
+ "Assets/Sprites/eye_attack02.png": [
+  "Assets/Resources/characters/EyeSkin.prefab"
+ ],
+ "Assets/Sprites/eye_critical.png": [
+  "Assets/Resources/characters/EyeSkin.prefab"
+ ],
+ "Assets/Sprites/eye_hit.png": [
+  "Assets/Resources/characters/EyeSkin.prefab"
+ ],
+ "Assets/Sprites/eye_idle.png": [
+  "Assets/Resources/characters/EyeSkin.prefab"
+ ],
+ "Assets/Sprites/fishman_attack.png": [
+  "Assets/Resources/characters/FishmanSkin.prefab"
+ ],
+ "Assets/Sprites/fishman_hit01.png": [
+  "Assets/Resources/characters/FishmanSkin.prefab"
+ ],
+ "Assets/Sprites/fishman_hit02.png": [
+  "Assets/Resources/characters/FishmanSkin.prefab"
+ ],
+ "Assets/Sprites/fishman_idle.png": [
+  "Assets/Resources/characters/FishmanSkin.prefab"
+ ],
+ "Assets/Sprites/fishman_jump.png": [
+  "Assets/Resources/characters/FishmanSkin.prefab"
+ ],
+ "Assets/Sprites/flame01.png": [
+  "Assets/Resources/gamefx/FXFlames.prefab",
+  "Assets/Resources/gamefx/FXFlamesUI.prefab"
+ ],
+ "Assets/Sprites/frog_attack.png": [
+  "Assets/Resources/characters/FrogSkin.prefab"
+ ],
+ "Assets/Sprites/frog_hit01.png": [
+  "Assets/Resources/characters/FrogSkin.prefab"
+ ],
+ "Assets/Sprites/frog_hit02.png": [
+  "Assets/Resources/characters/FrogSkin.prefab"
+ ],
+ "Assets/Sprites/frog_idle.png": [
+  "Assets/Resources/characters/FrogSkin.prefab"
+ ],
+ "Assets/Sprites/frog_jump.png": [
+  "Assets/Resources/characters/FrogSkin.prefab"
+ ],
+ "Assets/Sprites/ghost_attack01.png": [
+  "Assets/Resources/characters/GhostSkin.prefab"
+ ],
+ "Assets/Sprites/ghost_attack02.png": [
+  "Assets/Resources/characters/GhostSkin.prefab"
+ ],
+ "Assets/Sprites/ghost_critical.png": [
+  "Assets/Resources/characters/GhostSkin.prefab"
+ ],
+ "Assets/Sprites/ghost_hit.png": [
+  "Assets/Resources/characters/GhostSkin.prefab"
+ ],
+ "Assets/Sprites/ghost_idle.png": [
+  "Assets/Resources/characters/GhostSkin.prefab"
+ ],
+ "Assets/Sprites/header_footer.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/heal_fx01.png": [
+  "Assets/Resources/gamefx/FXHealing.prefab"
+ ],
+ "Assets/Sprites/heart_empty.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/heart_full.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/heart_ico.png": [
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Resources/UI/WeaponBoxOld.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/UI/WorldPage1.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/hero00_attack.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_death01.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_death02.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_death03.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/hero00_dodge.png": [
+  "Assets/Resources/Character.prefab"
+ ],
+ "Assets/Sprites/hero00_hit01.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_hit02.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_idle.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_jump.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_run01.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_run02.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_surprised.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_weapon.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/hero00_win.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/characters/Hero00Skin.prefab",
+  "Assets/Resources/characters/Hero01Skin.prefab"
+ ],
+ "Assets/Sprites/iPhoneX_screenLayout_inverted_portrait.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/ico_skull_border.png": [
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/UIMonsterCard.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab"
+ ],
+ "Assets/Sprites/impact01.png": [
+  "Assets/Resources/gamefx/FXBombExplosion.prefab",
+  "Assets/Resources/gamefx/FXHitImpact.prefab",
+  "Assets/Resources/gamefx/FXProjectileLandWeapon03.prefab"
+ ],
+ "Assets/Sprites/key_chest_big.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/key_chest_big_overlay.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/knight01.png": [
+  "Assets/Resources/npc/KnightEndGame.prefab"
+ ],
+ "Assets/Sprites/leech_attack.png": [
+  "Assets/Resources/characters/LeechSkin.prefab"
+ ],
+ "Assets/Sprites/leech_hit01.png": [
+  "Assets/Resources/characters/LeechSkin.prefab"
+ ],
+ "Assets/Sprites/leech_hit02.png": [
+  "Assets/Resources/characters/LeechSkin.prefab"
+ ],
+ "Assets/Sprites/leech_idle.png": [
+  "Assets/Resources/characters/LeechSkin.prefab"
+ ],
+ "Assets/Sprites/leech_jump.png": [
+  "Assets/Resources/characters/LeechSkin.prefab"
+ ],
+ "Assets/Sprites/lootCoin.png": [
+  "Assets/Resources/loot/lootCoin.prefab"
+ ],
+ "Assets/Sprites/lootCoinsPack01.png": [
+  "Assets/Resources/loot/lootCoinsPack01.prefab"
+ ],
+ "Assets/Sprites/lootCoinsPack02.png": [
+  "Assets/Resources/loot/lootCoinsPack02.prefab"
+ ],
+ "Assets/Sprites/lootCoinsPack03.png": [
+  "Assets/Resources/loot/lootCoinsPack03.prefab"
+ ],
+ "Assets/Sprites/lootKey.png": [
+  "Assets/Resources/loot/lootKey.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/lootKingToken.png": [
+  "Assets/Resources/loot/lootKingToken.prefab"
+ ],
+ "Assets/Sprites/lootLife.png": [
+  "Assets/Resources/loot/lootLife.prefab"
+ ],
+ "Assets/Sprites/miss_anim01.png": [
+  "Assets/Resources/gamefx/FXStatusMiss.prefab"
+ ],
+ "Assets/Sprites/mushroom_attack01.png": [
+  "Assets/Resources/characters/MushroomSkin.prefab"
+ ],
+ "Assets/Sprites/mushroom_attack02.png": [
+  "Assets/Resources/characters/MushroomSkin.prefab"
+ ],
+ "Assets/Sprites/mushroom_hit01.png": [
+  "Assets/Resources/characters/MushroomSkin.prefab"
+ ],
+ "Assets/Sprites/mushroom_hit02.png": [
+  "Assets/Resources/characters/MushroomSkin.prefab"
+ ],
+ "Assets/Sprites/mushroom_idle.png": [
+  "Assets/Resources/characters/MushroomSkin.prefab"
+ ],
+ "Assets/Sprites/notification.png": [
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/ShopChestBox.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/petrified_FX_over01.png": [
+  "Assets/Resources/gamefx/FXPetrifyTarget.prefab"
+ ],
+ "Assets/Sprites/petrified_FX_under01.png": [
+  "Assets/Resources/gamefx/FXPetrifyTarget.prefab"
+ ],
+ "Assets/Sprites/petrified_hit.png": [
+  "Assets/Resources/characters/HeroPetrifiedSkin.prefab"
+ ],
+ "Assets/Sprites/petrified_idle.png": [
+  "Assets/Resources/characters/HeroPetrifiedSkin.prefab"
+ ],
+ "Assets/Sprites/petrifying_spell09.png": [
+  "Assets/Resources/gamefx/FXPetrifyRay.prefab"
+ ],
+ "Assets/Sprites/popup_slice9.png": [
+  "Assets/Resources/UI/UIQuestPopup.prefab"
+ ],
+ "Assets/Sprites/popup_weapons.png": [
+  "Assets/Resources/UI/AdsPanel.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/popup_weapons_small.png": [
+  "Assets/Resources/UI/NoAdsAvailablePopup.prefab",
+  "Assets/Resources/UI/NotEnoughLootPopup.prefab",
+  "Assets/Resources/UI/WelcomeBackPopup.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/UI/WorldPage1.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/rays.png": [
+  "Assets/Resources/UI/RewardsPanel.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/roundedBar.png": [
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/UIMonsterCard.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/ruby_ico.png": [
+  "Assets/Resources/loot/lootRuby.prefab"
+ ],
+ "Assets/Sprites/salamanderAttackFX.png": [
+  "Assets/Resources/gamefx/FXAttackSalamander.prefab"
+ ],
+ "Assets/Sprites/salamander_attack.png": [
+  "Assets/Resources/characters/SalamanderSkin.prefab"
+ ],
+ "Assets/Sprites/salamander_hit01.png": [
+  "Assets/Resources/characters/SalamanderSkin.prefab"
+ ],
+ "Assets/Sprites/salamander_hit02.png": [
+  "Assets/Resources/characters/SalamanderSkin.prefab"
+ ],
+ "Assets/Sprites/salamander_idle.png": [
+  "Assets/Resources/characters/SalamanderSkin.prefab"
+ ],
+ "Assets/Sprites/salamander_jump.png": [
+  "Assets/Resources/characters/SalamanderSkin.prefab"
+ ],
+ "Assets/Sprites/shadow.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/loot/lootShadow.prefab",
+  "Assets/Resources/mapobjects/BombShadow.prefab"
+ ],
+ "Assets/Sprites/shadow_gradiant.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/shadow_gradiant_bottom.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/shadow_highlight.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/loot/lootLife.prefab",
+  "Assets/Resources/loot/lootReward.prefab",
+  "Assets/Resources/loot/lootRewardBoost.prefab",
+  "Assets/Resources/loot/lootRewardHero.prefab",
+  "Assets/Resources/loot/lootRewardWeaponLong.prefab",
+  "Assets/Resources/loot/lootRewardWeaponMedium.prefab",
+  "Assets/Resources/loot/lootRewardWeaponShort.prefab"
+ ],
+ "Assets/Sprites/skeleton_attack01.png": [
+  "Assets/Resources/characters/SkeletonSkin.prefab"
+ ],
+ "Assets/Sprites/skeleton_attack02.png": [
+  "Assets/Resources/characters/SkeletonSkin.prefab"
+ ],
+ "Assets/Sprites/skeleton_critical.png": [
+  "Assets/Resources/characters/SkeletonSkin.prefab"
+ ],
+ "Assets/Sprites/skeleton_hit.png": [
+  "Assets/Resources/characters/SkeletonSkin.prefab"
+ ],
+ "Assets/Sprites/skeleton_idle.png": [
+  "Assets/Resources/characters/SkeletonSkin.prefab"
+ ],
+ "Assets/Sprites/slice9_popup.png": [
+  "Assets/Resources/UI/RewardsPanel.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/snake_attack01.png": [
+  "Assets/Resources/characters/SnakeSkin.prefab"
+ ],
+ "Assets/Sprites/snake_attack02.png": [
+  "Assets/Resources/characters/SnakeSkin.prefab"
+ ],
+ "Assets/Sprites/snake_critical.png": [
+  "Assets/Resources/characters/SnakeSkin.prefab"
+ ],
+ "Assets/Sprites/snake_hit.png": [
+  "Assets/Resources/characters/SnakeSkin.prefab"
+ ],
+ "Assets/Sprites/snake_idle.png": [
+  "Assets/Resources/characters/SnakeSkin.prefab"
+ ],
+ "Assets/Sprites/sparkling0020.png": [
+  "Assets/Resources/gamefx/FXCoinsSparkling.prefab"
+ ],
+ "Assets/Sprites/sparkling_collect0008.png": [
+  "Assets/Resources/gamefx/FXCoinsSparklingCollect.prefab"
+ ],
+ "Assets/Sprites/spider_attack01.png": [
+  "Assets/Resources/characters/SpiderSkin.prefab"
+ ],
+ "Assets/Sprites/spider_attack02.png": [
+  "Assets/Resources/characters/SpiderSkin.prefab"
+ ],
+ "Assets/Sprites/spider_critical.png": [
+  "Assets/Resources/characters/SpiderSkin.prefab"
+ ],
+ "Assets/Sprites/spider_hit.png": [
+  "Assets/Resources/characters/SpiderSkin.prefab"
+ ],
+ "Assets/Sprites/spider_idle.png": [
+  "Assets/Resources/characters/SpiderSkin.prefab"
+ ],
+ "Assets/Sprites/splash01.png": [
+  "Assets/Resources/gamefx/FXDiveSplash.prefab"
+ ],
+ "Assets/Sprites/square_round.png": [
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/RewardsPanel.prefab",
+  "Assets/Resources/UI/ShopBox.prefab",
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Resources/UI/WeaponBoxOld.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/strawberry_attack.png": [
+  "Assets/Resources/characters/StrawberrySkin.prefab"
+ ],
+ "Assets/Sprites/strawberry_critical.png": [
+  "Assets/Resources/characters/StrawberrySkin.prefab"
+ ],
+ "Assets/Sprites/strawberry_hit.png": [
+  "Assets/Resources/characters/StrawberrySkin.prefab"
+ ],
+ "Assets/Sprites/strawberry_idle.png": [
+  "Assets/Resources/characters/StrawberrySkin.prefab"
+ ],
+ "Assets/Sprites/strawberry_jump.png": [
+  "Assets/Resources/characters/StrawberrySkin.prefab"
+ ],
+ "Assets/Sprites/tab_selected.png": [
+  "Assets/Resources/UI/WeaponBoxOld.prefab"
+ ],
+ "Assets/Sprites/target.png": [
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/target_critical.png": [
+  "Assets/Resources/Character.prefab"
+ ],
+ "Assets/Sprites/target_triangle.png": [
+  "Assets/Resources/Character.prefab",
+  "Assets/Resources/loot/lootLife.prefab",
+  "Assets/Resources/loot/lootReward.prefab",
+  "Assets/Resources/loot/lootRewardBoost.prefab",
+  "Assets/Resources/loot/lootRewardHero.prefab",
+  "Assets/Resources/loot/lootRewardWeaponLong.prefab",
+  "Assets/Resources/loot/lootRewardWeaponMedium.prefab",
+  "Assets/Resources/loot/lootRewardWeaponShort.prefab"
+ ],
+ "Assets/Sprites/target_weak.png": [
+  "Assets/Resources/Character.prefab"
+ ],
+ "Assets/Sprites/toxic_gaz0007.png": [
+  "Assets/Resources/gamefx/FXToxicGaz.prefab"
+ ],
+ "Assets/Sprites/toxic_mushroom_attack.png": [
+  "Assets/Resources/characters/MushroomToxicSkin.prefab"
+ ],
+ "Assets/Sprites/toxic_mushroom_hit01.png": [
+  "Assets/Resources/characters/MushroomToxicSkin.prefab"
+ ],
+ "Assets/Sprites/toxic_mushroom_hit02.png": [
+  "Assets/Resources/characters/MushroomToxicSkin.prefab"
+ ],
+ "Assets/Sprites/toxic_mushroom_idle.png": [
+  "Assets/Resources/characters/MushroomToxicSkin.prefab"
+ ],
+ "Assets/Sprites/toxic_mushroom_jump.png": [
+  "Assets/Resources/characters/MushroomToxicSkin.prefab"
+ ],
+ "Assets/Sprites/trompettiste.png": [
+  "Assets/Resources/npc/Trompettiste.prefab"
+ ],
+ "Assets/Sprites/underwater01.png": [
+  "Assets/Resources/characters/UnderwaterSkin.prefab",
+  "Assets/Resources/gamefx/FXUnderwater.prefab"
+ ],
+ "Assets/Sprites/unlock_chest_anim01.png": [
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/upgrade_available.png": [
+  "Assets/Resources/UI/HeroBox.prefab",
+  "Assets/Resources/UI/UIBadge.prefab",
+  "Assets/Resources/UI/WeaponBox.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/w_arrow_hit.png": [
+  "Assets/Resources/gamefx/FXProjectileLandWeapon03.prefab"
+ ],
+ "Assets/Sprites/weak_anim01.png": [
+  "Assets/Resources/gamefx/FXStatusWeak.prefab"
+ ],
+ "Assets/Sprites/whiteSquare.png": [
+  "Assets/Resources/BarHeroCanvas.prefab",
+  "Assets/Resources/BarMonsterCanvas.prefab",
+  "Assets/Resources/UI/AdsPanel.prefab",
+  "Assets/Resources/UI/MonsterQuestBox.prefab",
+  "Assets/Resources/UI/NoAdsAvailablePopup.prefab",
+  "Assets/Resources/UI/NotEnoughLootPopup.prefab",
+  "Assets/Resources/UI/RewardsController.prefab",
+  "Assets/Resources/UI/RewardsPanel.prefab",
+  "Assets/Resources/UI/UIMonsterCard.prefab",
+  "Assets/Resources/UI/UIQuestPopup.prefab",
+  "Assets/Resources/UI/WelcomeBackPopup.prefab",
+  "Assets/Resources/UI/WorldPage.prefab",
+  "Assets/Resources/UI/WorldPage1.prefab",
+  "Assets/Resources/whiteSquare.prefab",
+  "Assets/Scenes/Game.unity"
+ ],
+ "Assets/Sprites/whiteSquareTransparent.png": [
+  "Assets/Resources/weapons/weapon01/Weapon01ShapeField.prefab",
+  "Assets/Resources/weapons/weapon02/Weapon02ShapeField.prefab",
+  "Assets/Resources/weapons/weapon03/Weapon03ShapeField.prefab",
+  "Assets/Resources/weapons/weapon04/Weapon04ShapeField.prefab",
+  "Assets/Resources/weapons/weapon04bomb/Weapon04BombShapeField.prefab",
+  "Assets/Resources/weapons/weapon05/Weapon05ShapeField.prefab",
+  "Assets/Resources/weapons/weapon06/Weapon06ShapeField.prefab",
+  "Assets/Resources/weapons/weapon07/Weapon07ShapeField.prefab",
+  "Assets/Resources/weapons/weapon08/Weapon08ShapeField.prefab",
+  "Assets/Resources/weapons/weapon09/Weapon09ShapeField.prefab"
+ ],
+ "Assets/Sprites/woodlog_attack.png": [
+  "Assets/Resources/characters/WoodlogSkin.prefab"
+ ],
+ "Assets/Sprites/woodlog_hit01.png": [
+  "Assets/Resources/characters/WoodlogSkin.prefab"
+ ],
+ "Assets/Sprites/woodlog_hit02.png": [
+  "Assets/Resources/characters/WoodlogSkin.prefab"
+ ],
+ "Assets/Sprites/woodlog_idle.png": [
+  "Assets/Resources/characters/WoodlogSkin.prefab"
+ ],
+ "Assets/Sprites/woodlog_jump.png": [
+  "Assets/Resources/characters/WoodlogSkin.prefab"
+ ]
+}

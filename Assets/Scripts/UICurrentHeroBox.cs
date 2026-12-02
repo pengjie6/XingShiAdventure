@@ -90,7 +90,7 @@ public class UICurrentHeroBox : MonoBehaviour
 		_upgradePriceText.text = levelUpPriceAmount + InlineSprites.GetLootInlineSprite("lootCoin");
 		bool interactable = App.Instance.Player.LootManager.CanAfford("lootCoin", levelUpPriceAmount);
 		_upgradeButton.interactable = interactable;
-		_upgradeButton.SetDisabledExplanation("金币不足");
+		_upgradeButton.SetDisabledExplanation("果核不足");
 		_levelText.text = $"等级 {_hero.Level}";
 	}
 

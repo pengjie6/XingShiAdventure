@@ -52,7 +52,7 @@ public class UIWorldPage : MonoBehaviour
 	public string WorldId => _worldData.Config.Id;
 
 	/// <summary>
-	/// 世界在配置里的序号（从 0 开始）。翻页一律按这个序号算，
+	/// 秘境在配置里的序号（从 0 开始）。翻页一律按这个序号算，
 	/// 不用页面列表下标——GetAllConfigs() 返回的是 Dictionary.Values，
 	/// 顺序不保证与 Index 一致。
 	/// </summary>
@@ -125,7 +125,7 @@ public class UIWorldPage : MonoBehaviour
 		{
 			return;
 		}
-		// 第一个世界没有上一页，隐藏即可。
+		// 第一个秘境没有上一页，隐藏即可。
 		bool hasPreviousWorld = _worldData.Config.Index > 0;
 		_prevWorldButton.gameObject.SetActive(hasPreviousWorld);
 		if (!hasPreviousWorld)
@@ -136,12 +136,12 @@ public class UIWorldPage : MonoBehaviour
 	}
 
 	/// <summary>
-	/// 「上一世界」按钮有两种落位：
-	/// 1) 已解锁世界：右上角，紧挨「下一世界」左边；
-	/// 2) 未解锁世界：整页被 UINextWorldPopup 的「解锁条件」卡片盖住，右上角正好落在卡片里，
+	/// 「上一秘境」按钮有两种落位：
+	/// 1) 已解锁秘境：右上角，紧挨「下一秘境」左边；
+	/// 2) 未解锁秘境：整页被 UINextWorldPopup 的「解锁条件」卡片盖住，右上角正好落在卡片里，
 	///    按钮会被压住点不到。此时挪到左上角（与标题同一行）—— 卡片是从标题下方开始的，
 	///    左上角是空白区。配合 prefab 里把它排在 Panel 子节点的最后一位，
-	///    保证玩家在任何页面上都退得回去，不会卡死在锁定世界。
+	///    保证玩家在任何页面上都退得回去，不会卡死在锁定秘境。
 	/// </summary>
 	private void ApplyPrevWorldButtonLayout()
 	{
@@ -182,8 +182,8 @@ public class UIWorldPage : MonoBehaviour
 		{
 			_chestPanel.gameObject.SetActive( true);
 		}
-		// 每次进入这一页都重新判定「下一世界」按钮的显隐并刷新解锁百分比，
-		// 否则通关/任务进度变化后，按钮上的百分比要等下一次世界解锁才更新。
+		// 每次进入这一页都重新判定「下一秘境」按钮的显隐并刷新解锁百分比，
+		// 否则通关/任务进度变化后，按钮上的百分比要等下一次秘境解锁才更新。
 		UpdateNextWorldButtonState();
 		UpdatePrevWorldButtonState();
 	}
@@ -256,9 +256,9 @@ public class UIWorldPage : MonoBehaviour
 
 	private void UpdateNextWorldButtonText()
 	{
-		// 滑动翻页已关闭，「下一世界」按钮是唯一的翻页入口，
-		// 所以这里取「下一个世界」而不是「下一个未解锁的世界」：
-		// 下个世界若已解锁，它的解锁任务必然全部完成，GetUnlockCompletion01() 返回 1，显示 100%。
+		// 滑动翻页已关闭，「下一秘境」按钮是唯一的翻页入口，
+		// 所以这里取「下一个秘境」而不是「下一个未解锁的秘境」：
+		// 下个秘境若已解锁，它的解锁任务必然全部完成，GetUnlockCompletion01() 返回 1，显示 100%。
 		WorldConfig nextWorld = MonoSingleton<WorldConfigs>.Instance.GetNextWorld(_worldData.Config.Id);
 		if (!nextWorld.IsValid())
 		{
@@ -270,9 +270,9 @@ public class UIWorldPage : MonoBehaviour
 
 	private void UpdateNextWorldButtonState()
 	{
-		// 后面还有世界、且当前世界已经解锁时才显示按钮。
-		// 当前世界未解锁时整页被「解锁条件」卡片覆盖：按钮既看不见，
-		// 也不该让玩家再往后跳（会连跳好几页锁定世界，彻底出不来）。
+		// 后面还有秘境、且当前秘境已经解锁时才显示按钮。
+		// 当前秘境未解锁时整页被「解锁条件」卡片覆盖：按钮既看不见，
+		// 也不该让玩家再往后跳（会连跳好几页锁定秘境，彻底出不来）。
 		WorldConfig nextWorld = MonoSingleton<WorldConfigs>.Instance.GetNextWorld(_worldData.Config.Id);
 		if (nextWorld.IsValid() && IsUnlocked())
 		{
