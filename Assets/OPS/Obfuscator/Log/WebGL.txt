@@ -10276,6 +10276,7 @@
 [Debug][OPS.OBF][Setup] Found dependency directories (29):
   - D:\unitystudy\engine\2021.3.45f2c1\Editor\Data\MonoBleedingEdge\lib\mono\unityjit-win32
   - D:\unitystudy\engine\2021.3.45f2c1\Editor\Data\Managed\UnityEngine
+  - D:\unitystudy\engine\2021.3.45f2c1\Editor\Data\PlaybackEngines\WebGLSupport\Managed
   - D:\unitystudy\engine\2021.3.45f2c1\Editor\Data\Managed
   - D:\unitystudy\engine\2021.3.45f2c1\Editor\Data\MonoBleedingEdge\lib\mono\unityjit-win32\Facades
   - D:\unitystudy\engine\2021.3.45f2c1\Editor\Data\PlaybackEngines\WebGLSupport
@@ -10293,7 +10294,6 @@
   - D:\unitystudy\project\小小RPG\Assets\OPS\Obfuscator\Editor\Plugins
   - D:\unitystudy\project\小小RPG\Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime
   - D:\unitystudy\project\小小RPG\Library\PackageCache\com.unity.ext.nunit@1.0.6\net35\unity-custom
-  - D:\unitystudy\engine\2021.3.45f2c1\Editor\Data\PlaybackEngines\WebGLSupport\Managed
   - D:\unitystudy\project\小小RPG\Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\AOT
   - Assets\Plugins
   - Assets\OPS\Plugins\Json
@@ -57056,8 +57056,6 @@
 [Debug][OPS.OBF][OnObfuscate_Assemblies] [Assembly-CSharp-firstpass] UnityStandardAssets.Utility.TimedObjectActivator/Action has not method, so skip Random Code creation!
 [Debug][OPS.OBF][OnObfuscate_Assemblies] [Assembly-CSharp-firstpass] UnityStandardAssets.Utility.WaypointProgressTracker/ProgressStyle has not method, so skip Random Code creation!
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component Method ControlFlow
-[Warning][OPS.OBF][OnObfuscate_Assemblies] The method control flow obfuscation got skipped by your settings!
-[Warning][OPS.OBF][OnObfuscate_Assemblies] The method control flow obfuscation got skipped by your settings!
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component String - Obfuscation
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component Suppress ILDasm
 [Info][OPS.OBF][OnObfuscate_Assemblies] [Assembly-CSharp] Add SuppressIldasmAttribute...
@@ -57086,8 +57084,6 @@
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component String - Obfuscation
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Suppress ILDasm
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Tampering - Protection
-[Warning][OPS.OBF][OnPostObfuscate_Assemblies] The tampering protection got skipped by your settings!
-[Warning][OPS.OBF][OnPostObfuscate_Assemblies] The tampering protection got skipped by your settings!
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Not Obfuscate Cause
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] [Assembly-CSharp] Skip add not obfuscated cause ...
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] [Assembly-CSharp-firstpass] Skip add not obfuscated cause ...
