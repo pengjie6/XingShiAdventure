@@ -194,7 +194,7 @@
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Iterate components in not loaded build scene Assets/Scenes/Game.unity.
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 7 Root GameObjects in Scene Assets/Scenes/Game.unity
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 2373 Components in Scene Assets/Scenes/Game.unity
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 2349 Components in Scene Assets/Scenes/Game.unity
 [Info][OPS.OBF][OnAnalyse_Component_Scenes] Process component Analyse Unity Event Component
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in AppCanvas of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in AppCanvas of type UnityEngine.Canvas
@@ -603,34 +603,10 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in CheatMenuButton of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in CheatMenuButton of type UIGameButton
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Credits of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Name1 of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Name1 of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Name1 of type TMPro.TextMeshProUGUI
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Description1 of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Description1 of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Description1 of type TMPro.TextMeshProUGUI
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterIcon1 of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterIcon1 of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterIcon1 of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterButton1 of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterButton1 of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterButton1 of type UIGameButton
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterButton1 of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Name2 of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Name2 of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Name2 of type TMPro.TextMeshProUGUI
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Description2 of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Description2 of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Description2 of type TMPro.TextMeshProUGUI
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterIcon2 of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterIcon2 of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterIcon2 of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterButton2 of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterButton2 of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TwitterButton2 of type UIGameButton
@@ -3179,44 +3155,12 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for CheatMenuButton (1):
   - UIGameButton
 
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TextMeshProUGUI for Name1
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Name1 (1):
-  - TMPro.TextMeshProUGUI
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TextMeshProUGUI for Description1
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Description1 (1):
-  - TMPro.TextMeshProUGUI
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for TwitterIcon1
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TwitterIcon1 (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Image (1):
-  - UnityEngine.UI.Image
-
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UIGameButton for TwitterButton1
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TwitterButton1 (1):
   - UIGameButton
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for TwitterButton1
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TwitterButton1 (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TextMeshProUGUI for Name2
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Name2 (1):
-  - TMPro.TextMeshProUGUI
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TextMeshProUGUI for Description2
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Description2 (1):
-  - TMPro.TextMeshProUGUI
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for TwitterIcon2
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TwitterIcon2 (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Image (1):
   - UnityEngine.UI.Image
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UIGameButton for TwitterButton2
@@ -57049,8 +56993,6 @@
 [Debug][OPS.OBF][OnObfuscate_Assemblies] [Assembly-CSharp-firstpass] UnityStandardAssets.Utility.TimedObjectActivator/Action has not method, so skip Random Code creation!
 [Debug][OPS.OBF][OnObfuscate_Assemblies] [Assembly-CSharp-firstpass] UnityStandardAssets.Utility.WaypointProgressTracker/ProgressStyle has not method, so skip Random Code creation!
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component Method ControlFlow
-[Warning][OPS.OBF][OnObfuscate_Assemblies] The method control flow obfuscation got skipped by your settings!
-[Warning][OPS.OBF][OnObfuscate_Assemblies] The method control flow obfuscation got skipped by your settings!
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component String - Obfuscation
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component Suppress ILDasm
 [Info][OPS.OBF][OnObfuscate_Assemblies] [Assembly-CSharp] Add SuppressIldasmAttribute...
@@ -57079,8 +57021,6 @@
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component String - Obfuscation
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Suppress ILDasm
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Tampering - Protection
-[Warning][OPS.OBF][OnPostObfuscate_Assemblies] The tampering protection got skipped by your settings!
-[Warning][OPS.OBF][OnPostObfuscate_Assemblies] The tampering protection got skipped by your settings!
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Not Obfuscate Cause
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] [Assembly-CSharp] Skip add not obfuscated cause ...
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] [Assembly-CSharp-firstpass] Skip add not obfuscated cause ...

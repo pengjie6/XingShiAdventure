@@ -85,7 +85,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 512
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -172,7 +172,7 @@ TextureImporter:
       spriteID: cbfd769e37c149a0a4c850bbd703280e
       internalID: 21300000
       vertices: []
-      indices: []
+      indices: 
       edges: []
       weights: []
     - serializedVersion: 2
@@ -199,7 +199,7 @@ TextureImporter:
       spriteID: 99c91adb79884e4f8e71adeb05fd7855
       internalID: 21300002
       vertices: []
-      indices: []
+      indices: 
       edges: []
       weights: []
     - serializedVersion: 2
@@ -227,7 +227,7 @@ TextureImporter:
       spriteID: 17f9c301d2e84eb58637f3674c02f463
       internalID: 21300004
       vertices: []
-      indices: []
+      indices: 
       edges: []
       weights: []
     - serializedVersion: 2
@@ -257,7 +257,7 @@ TextureImporter:
       spriteID: e99e259f0f68466fa77b949aea3e2286
       internalID: 21300006
       vertices: []
-      indices: []
+      indices: 
       edges: []
       weights: []
     - serializedVersion: 2
@@ -285,7 +285,7 @@ TextureImporter:
       spriteID: 2c64322cade54edc8895aec9c39e9c6b
       internalID: 21300008
       vertices: []
-      indices: []
+      indices: 
       edges: []
       weights: []
     - serializedVersion: 2
@@ -312,7 +312,7 @@ TextureImporter:
       spriteID: c2724293e71444539c5e411143ec8491
       internalID: 21300010
       vertices: []
-      indices: []
+      indices: 
       edges: []
       weights: []
     outline: []
@@ -321,7 +321,7 @@ TextureImporter:
     spriteID: 
     internalID: 0
     vertices: []
-    indices: []
+    indices: 
     edges: []
     weights: []
     secondaryTextures: []
