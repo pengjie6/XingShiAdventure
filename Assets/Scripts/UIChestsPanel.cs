@@ -25,6 +25,8 @@ public class UIChestsPanel : MonoBehaviour
 		_adsPanel = UIAdsPanel.Create();
 		_chestAdsBoxData = chestManager.GetChestData("chestAds");
 		_chestAdsBox.Init(_chestAdsBoxData);
+		// 广告宝箱：挂上「视频广告」角标
+		UIAdBadge.Attach(_chestAdsBox.GetComponent<RectTransform>());
 		UpdateChestVisibility();
 		if (!MonoSingleton<GameAdsController>.IsCreated())
 		{

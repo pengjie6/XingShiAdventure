@@ -151,13 +151,20 @@ public class UIShopPanel : UIMenuPage
                 string price = item.PriceText;
                 string description = item.Amount.ToString("### ### ###").Trim();
                 string imagePath = item.ImagePath;
-                Color color = "#FF3346FF".ToColor();
+                // 大数字直接印在浅棕卡面上，暗红/橙色对比度不足，改用暖深棕（与角标同色）
+                Color color = "#49372FFF".ToColor();
                 if (item.Id == "productRubiesVideo")
                 {
                     _productBoxes[item.Id].SetPriceFont("Fonts & Materials/DroidSansFallback SDF", "Fonts & Materials/DroidSans SDF - NoOutline");
-                    price = item.Description;
+                    price = "看广告";
                 }
                 _productBoxes[item.Id].UpdateProduct(price, description, imagePath, color, item.Bonus);
+                if (item.Id == "productRubiesVideo")
+                {
+                    // 视频广告卡：价格位换成高对比白字，再挂一个角标
+                    _productBoxes[item.Id].SetAdPriceLabel("看广告");
+                    UIAdBadge.Attach(_productBoxes[item.Id].GetComponent<RectTransform>());
+                }
             }
         }
     }
@@ -172,7 +179,8 @@ public class UIShopPanel : UIMenuPage
                 string price = LootProfile.Create(item.PriceLootId, item.PriceLootAmount).ToString();
                 string description = GetCoinsPackRewardAmount(item).ToString("### ### ###").Trim();
                 string imagePath = item.ImagePath;
-                Color color = "#FF8E02FF".ToColor();
+                // 捏捏币区大数字同样改暖深棕，避免橙色压浅棕卡面看不清
+                Color color = "#49372FFF".ToColor();
                 _productBoxes[item.Id].UpdateProduct(price, description, imagePath, color, item.Bonus);
             }
         }

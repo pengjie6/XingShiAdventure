@@ -6,6 +6,15 @@ using UnityEngine.UI;
 
 public class UIWorldPage : MonoBehaviour
 {
+	private void Awake()
+	{
+		// 世界页的「惊喜福袋」是广告宝箱（ChestType.Ads），补一个视频广告角标
+		Transform chestAds = UIAdBadge.FindDeep(transform, "ChestAds");
+		if (chestAds != null)
+		{
+			UIAdBadge.Attach(chestAds as RectTransform);
+		}
+	}
 	[SerializeField]
 	private UINextWorldPopup _nextWorldPopup;
 

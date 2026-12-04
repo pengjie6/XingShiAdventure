@@ -64,9 +64,35 @@ public class UIShopPanelBox : MonoBehaviour
 
 	public void SetPriceFont(string fontPath, string matPath)
 	{
-		_priceText.font = (Resources.Load(fontPath, typeof(TMP_FontAsset)) as TMP_FontAsset);
-		_priceText.fontMaterial = (Resources.Load(matPath, typeof(Material)) as Material);
+		TMP_FontAsset fontAsset = Resources.Load(fontPath, typeof(TMP_FontAsset)) as TMP_FontAsset;
+		if (fontAsset == null)
+		{
+			return;
+		}
+		_priceText.font = fontAsset;
+		// 用字体自带的图集材质，外挂别的字体材质会导致图集不匹配、配色异常
+		Material material = new Material(fontAsset.material);
+		material.EnableKeyword("OUTLINE_ON");
+		material.SetFloat("_OutlineWidth", 0.25f);
+		material.SetColor("_OutlineColor", Color.black);
+		material.SetColor("_FaceColor", Color.white);
+		_priceText.fontMaterial = material;
 	}
+
+	/// <summary>广告按钮的价格位：高对比白字 + 黑描边，任何卡面都看得清</summary>
+	public void SetAdPriceLabel(string text)
+	{
+	_priceText.text = text;
+	_priceText.enableAutoSizing = false;
+	_priceText.fontSize = 30f;
+	_priceText.enableWordWrapping = false;
+
+	// 只处理价格位本身：底部长条是深色，白字最清楚。
+	// 不再整卡刷白——卡面大数字已按浅棕底调成暖深棕，刷白反而看不清
+	_priceText.color = Color.white;
+	_priceText.faceColor = Color.white;
+	_priceText.alpha = 1f;
+}
 
 	public void UpdateProduct(string price, string description, string imagePath, Color color, string bonus)
 	{
