@@ -179,7 +179,7 @@ public class UIShopPanel : UIMenuPage
                 string price = LootProfile.Create(item.PriceLootId, item.PriceLootAmount).ToString();
                 string description = GetCoinsPackRewardAmount(item).ToString("### ### ###").Trim();
                 string imagePath = item.ImagePath;
-                // 捏捏币区大数字同样改暖深棕，避免橙色压浅棕卡面看不清
+                // 云纹币区大数字同样改深色，避免亮色压浅卡面看不清
                 Color color = "#49372FFF".ToColor();
                 _productBoxes[item.Id].UpdateProduct(price, description, imagePath, color, item.Bonus);
             }

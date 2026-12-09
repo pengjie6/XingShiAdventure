@@ -68,7 +68,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["mushroom"] = new MonsterConfig
 		{
 			Id = "mushroom",
-			Name = "捏捏菇",
+			Name = "岚菇",
 			DamageMin = 10,
 			DamageMax = 16,
 			HP = 20,
@@ -91,7 +91,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["woodlog"] = new MonsterConfig
 		{
 			Id = "woodlog",
-			Name = "木墩怪",
+			Name = "古木卫",
 			DamageMin = 14,
 			DamageMax = 22,
 			HP = 35,
@@ -114,7 +114,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["acorn"] = new MonsterConfig
 		{
 			Id = "acorn",
-			Name = "铁甲果",
+			Name = "岩栗卫",
 			DamageMin = 10,
 			DamageMax = 28,
 			HP = 52,
@@ -137,7 +137,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["chest"] = new MonsterConfig
 		{
 			Id = "chest",
-			Name = "福匣怪",
+			Name = "宝匣怪",
 			DamageMin = 0,
 			DamageMax = 0,
 			HP = 15,
@@ -161,7 +161,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["chestLocked"] = new MonsterConfig
 		{
 			Id = "chestLocked",
-			Name = "福匣怪",
+			Name = "宝匣怪",
 			DamageMin = 0,
 			DamageMax = 0,
 			HP = 1,
@@ -180,7 +180,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["chestPub"] = new MonsterConfig
 		{
 			Id = "chestPub",
-			Name = "福匣怪",
+			Name = "宝匣怪",
 			DamageMin = 0,
 			DamageMax = 0,
 			HP = 1,
@@ -201,7 +201,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["chestSmall"] = new MonsterConfig
 		{
 			Id = "chestSmall",
-			Name = "福匣怪",
+			Name = "宝匣怪",
 			DamageMin = 0,
 			DamageMax = 0,
 			HP = 30,
@@ -223,7 +223,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["chestMedium"] = new MonsterConfig
 		{
 			Id = "chestMedium",
-			Name = "福匣怪",
+			Name = "宝匣怪",
 			DamageMin = 0,
 			DamageMax = 0,
 			HP = 50,
@@ -245,7 +245,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["chestBig"] = new MonsterConfig
 		{
 			Id = "chestBig",
-			Name = "福匣怪",
+			Name = "宝匣怪",
 			DamageMin = 0,
 			DamageMax = 0,
 			HP = 90,
@@ -267,7 +267,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["strawberry"] = new MonsterConfig
 		{
 			Id = "strawberry",
-			Name = "爆浆莓",
+			Name = "赤晶莓",
 			DamageMin = 16,
 			DamageMax = 18,
 			HP = 65,
@@ -290,7 +290,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["dragon"] = new MonsterConfig
 		{
 			Id = "dragon",
-			Name = "烈焰蛟",
+			Name = "苍冥蛟",
 			DamageMin = 16,
 			DamageMax = 44,
 			HP = 86,
@@ -314,7 +314,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["skeleton"] = new MonsterConfig
 		{
 			Id = "skeleton",
-			Name = "白骨卫",
+			Name = "白骨哨",
 			DamageMin = 15,
 			DamageMax = 24,
 			HP = 30,
@@ -337,7 +337,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["snake"] = new MonsterConfig
 		{
 			Id = "snake",
-			Name = "青鳞蛇",
+			Name = "青鳞蚺",
 			DamageMin = 24,
 			DamageMax = 66,
 			HP = 129,
@@ -360,7 +360,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["spider"] = new MonsterConfig
 		{
 			Id = "spider",
-			Name = "八足煞",
+			Name = "崖蛛",
 			DamageMin = 21,
 			DamageMax = 33,
 			HP = 52,
@@ -384,7 +384,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["ghost"] = new MonsterConfig
 		{
 			Id = "ghost",
-			Name = "灯笼鬼",
+			Name = "雾灯魂",
 			DamageMin = 15,
 			DamageMax = 42,
 			HP = 78,
@@ -407,7 +407,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["eye"] = new MonsterConfig
 		{
 			Id = "eye",
-			Name = "天眼怪",
+			Name = "穹瞳",
 			DamageMin = 24,
 			DamageMax = 27,
 			HP = 98,
@@ -431,7 +431,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["fishman"] = new MonsterConfig
 		{
 			Id = "fishman",
-			Name = "浪里鲛",
+			Name = "云鲛",
 			DamageMin = 23,
 			DamageMax = 36,
 			HP = 45,
@@ -454,7 +454,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["leech"] = new MonsterConfig
 		{
 			Id = "leech",
-			Name = "吮血虫",
+			Name = "噬风蛭",
 			DamageMin = 32,
 			DamageMax = 50,
 			HP = 79,
@@ -477,7 +477,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["mushroomToxic"] = new MonsterConfig
 		{
 			Id = "mushroomToxic",
-			Name = "紫瘟菇",
+			Name = "瘴纹菇",
 			DamageMin = 36,
 			DamageMax = 55,
 			HP = 132,
@@ -501,7 +501,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["salamander"] = new MonsterConfig
 		{
 			Id = "salamander",
-			Name = "焰尾蜥",
+			Name = "熔羽蜥",
 			DamageMin = 23,
 			DamageMax = 63,
 			HP = 117,
@@ -524,7 +524,7 @@ public class MonsterConfigs : Configs<MonsterConfigs>
 		_configs["frog"] = new MonsterConfig
 		{
 			Id = "frog",
-			Name = "鼓嘴蛙",
+			Name = "鸣涧蛙",
 			DamageMin = 36,
 			DamageMax = 41,
 			HP = 146,
