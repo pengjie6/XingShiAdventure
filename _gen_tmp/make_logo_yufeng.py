@@ -56,29 +56,37 @@ def draw_title(draw, cx, cy, size, text=TITLE):
     bbox=draw.textbbox((0,0),text,font=f)
     tw=bbox[2]-bbox[0]; th=bbox[3]-bbox[1]
     x=cx-tw/2-bbox[0]; y=cy-th/2-bbox[1]
-    for dx,dy in [(-3,0),(3,0),(0,-3),(0,3),(-2,-2),(2,-2),(-2,2),(2,2)]:
+    # outline thickness scales with font size (big title needs a bold dark edge)
+    o=max(3,size//20)
+    for dx,dy in [(-o,0),(o,0),(0,-o),(0,o),(-o,-o),(o,-o),(-o,o),(o,o)]:
         draw.text((x+dx,y+dy),text,font=f,fill=SLATE_D+(255,))
     draw.text((x,y),text,font=f,fill=SILVER+(255,))
     # thin jade highlight line under
     draw.line([(cx-tw*0.42,y+th*0.96),(cx+tw*0.42,y+th*0.96)],fill=JADE+(200,),width=max(2,size//14))
 
 def make_boot(raw_path, out_path):
+    """Boot logo 1024x1024: big emblem + LARGE title (user requested bigger)."""
     W,H=1024,1024
     cv=Image.new("RGBA",(W,H),(0,0,0,0))
-    emb=fit_emblem(raw_path,(W,int(H*0.78)))
-    cv.alpha_composite(emb,((W-emb.width)//2,int(H*0.04)))
+    emb=fit_emblem(raw_path,(W,int(H*0.70)))
+    cv.alpha_composite(emb,((W-emb.width)//2,int(H*0.02)))
     d=ImageDraw.Draw(cv)
-    draw_title(d,W//2,int(H*0.86),92)
+    # Title must fit inside W with 6 glyphs. 6*132=792, leaves margin.
+    draw_title(d,W//2,int(H*0.85),132)
     cv.save(out_path)
     print("boot logo:",out_path,cv.size)
 
 def make_home(raw_path, out_path):
+    """Home logo 784x700: emblem smaller, title much larger for legibility.
+    GameLogoOverlay scales whole image to 17.5% of canvas height, so the title
+    needs ~130px in-image to read well on phone. 6*130=780 ~ fits 784 width."""
     W,H=784,700
     cv=Image.new("RGBA",(W,H),(0,0,0,0))
-    emb=fit_emblem(raw_path,(W,int(H*0.82)))
-    cv.alpha_composite(emb,((W-emb.width)//2,int(H*0.02)))
+    emb=fit_emblem(raw_path,(W,int(H*0.62)))
+    cv.alpha_composite(emb,((W-emb.width)//2,int(H*0.01)))
     d=ImageDraw.Draw(cv)
-    draw_title(d,W//2,int(H*0.88),72)
+    # 112px: ~2x the old 72px, but leaves ~24px margin each side (no clipping)
+    draw_title(d,W//2,int(H*0.82),112)
     cv.save(out_path)
     print("home logo:",out_path,cv.size)
 
