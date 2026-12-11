@@ -63,7 +63,7 @@ public class ChestConfigs : Configs<ChestConfigs>
 		AddConfig(new ChestConfig
 		{
 			Id = "chestAds",
-			Name = "云锦宝匣",
+			Name = "云霞宝匣",
 			ChestType = ChestType.Ads,
 			WaitingTimeHour = 4,
 			Max = 3,
@@ -78,7 +78,7 @@ public class ChestConfigs : Configs<ChestConfigs>
 		AddConfig(new ChestConfig
 		{
 			Id = "chestTimedFree",
-			Name = "每日锦匣",
+			Name = "每日云匣",
 			ChestType = ChestType.TimedFree,
 			WaitingTimeHour = 4,
 			Max = 1,
@@ -93,7 +93,7 @@ public class ChestConfigs : Configs<ChestConfigs>
 		AddConfig(new ChestConfig
 		{
 			Id = "chestPremium1",
-			Name = "鎏云宝匣",
+			Name = "鎏影宝匣",
 			ChestType = ChestType.Big,
 			WaitingTimeHour = 0,
 			Max = int.MaxValue,
@@ -112,7 +112,7 @@ public class ChestConfigs : Configs<ChestConfigs>
 		AddConfig(new ChestConfig
 		{
 			Id = "chestPremium2",
-			Name = "鎏云宝匣",
+			Name = "鎏影宝匣",
 			ChestType = ChestType.Big,
 			WaitingTimeHour = 0,
 			Max = int.MaxValue,

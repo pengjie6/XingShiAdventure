@@ -13,7 +13,7 @@ public class HeroConfigs : Configs<HeroConfigs>
 		_configs["hero00"] = new HeroConfig
 		{
 			Id = "hero00",
-			Name = "云倾",
+			Name = "崖影",
 			HpMaxBase = 60,
 			HpLevelUpPriceVariant = 100,
 			MissRate = 0.08f

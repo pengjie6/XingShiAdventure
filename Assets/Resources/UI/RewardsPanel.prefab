@@ -3628,7 +3628,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u78D0\u5CB3\u9524"
+  m_text: "\u6C89\u5D16\u9524"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 7fe2df4ff89d91d68ab1681052cf4c90, type: 2}
@@ -3637,7 +3637,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281079148
+    rgba: 4294967295
   m_fontColor: {r: 0.423529, g: 0.0829412, b: 0.171176, a: 1}
   m_enableVertexGradient: 0
   m_fontColorGradient:
@@ -3831,7 +3831,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280820803
+    rgba: 4294967295
   m_fontColor: {r: 0.2627451, g: 0.1411765, b: 0.1568628, a: 1}
   m_enableVertexGradient: 0
   m_fontColorGradient:
@@ -4176,10 +4176,10 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u78D0\u5CB3\u9524"
+  m_text: "\u6C89\u5D16\u9524"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 860e2a87b78f7813460dc141801f269f, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: ab493b81edab6a7e75005a264e8edf1f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4325,7 +4325,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4283976498
+    rgba: 4294967295
   m_fontColor: {r: 0.1960784, g: 0.2941177, b: 0.345098, a: 1}
   m_enableVertexGradient: 0
   m_fontColorGradient:
@@ -4660,7 +4660,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
     Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
-  m_text: "\u78D0\u5CB3\u9524"
+  m_text: "\u6C89\u5D16\u9524"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 09fbd950dd710a39a734ff8bdd7a4268, type: 2}

@@ -1258,7 +1258,7 @@ MonoBehaviour:
   m_text: "5 000"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 860e2a87b78f7813460dc141801f269f, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: ab493b81edab6a7e75005a264e8edf1f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

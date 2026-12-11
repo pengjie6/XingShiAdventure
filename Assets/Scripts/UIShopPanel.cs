@@ -239,7 +239,7 @@ public class UIShopPanel : UIMenuPage
             }
             else
             {
-                App.Instance.MenuEvents.OnTextOverlayRequested("红宝石不足", new Vector3(0f, 300f, 0f));
+                App.Instance.MenuEvents.OnTextOverlayRequested("黛玉髓不足", new Vector3(0f, 300f, 0f));
             }
         }
     }

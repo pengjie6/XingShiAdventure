@@ -1,0 +1,154 @@
+=== REFERENCED PNG COUNT: 339 / 713 ===
+
+[Assets/AdSDK/AdSDK/Resources] 12
+  close (2).png, ima1.png, ima2.png, ui_coin.png, ui_upgrades_frame.png, vd (2).png, ×.png, 乐捏攻克难关cbl.png, 侧边栏 (2).png, 侧边栏底板.png, 按钮.png, 领取按钮.png
+
+[Assets/Images] 19
+  CFXM3_T_SmokePuff.png, CFXM_T_Anim4_RoundedLines.png, CFXM_T_Ripple.png, CFXM_T_Smoke_4Frames.png, EmojiOne.png, LiberationSans SDF Atlas.png, coinFx.png, delete.png, dots.png, gaLogo.png, game.png, home.png, info.png, instrument.png, question.png, shining_star.png, shining_star2.png, update_orange.png, user.png
+
+[Assets/Resources/UI] 12
+  UI_chest_ico.png, UI_reward_hero00.png, UI_shop_chest03.png, UI_weaponStatusClock.png, UI_weaponStatusOverlay.png, UI_weaponStatusRepair.png, UI_weaponStatusUpgrade.png, btn_red.png, btn_selection.png, chestAds.png, play_button.png, shopProductRubies5.png
+
+[Assets/Resources/fonts & materials] 3
+  ARIALBD NumbersSymbols SDF Atlas.png, DroidSansFallback SDF Atlas.png, FiraSansExtraCondensed-ExtraBold SDF Atlas.png
+
+[Assets/Resources/heroes] 1
+  UI_hero00.png
+
+[Assets/Resources/monsters] 1
+  mushroom.png
+
+[Assets/Resources/sprite assets] 5
+  InlineSpriteAtlas.png, InlineSpriteAtlas_0.png, InlineSpriteAtlas_1.png, InlineSpriteAtlas_2.png, InlineSpriteAtlas_3.png
+
+[Assets/Resources/weapons/weapon01] 6
+  UI_w_weapon01.png, UI_w_weapon01_broken.png, target-shape_weapon01.png, weapon01.png, weapon01Shape.png, weapon01b.png
+
+[Assets/Resources/weapons/weapon02] 5
+  UI_w_weapon02.png, UI_w_weapon02_broken.png, weapon02.png, weapon02Shape.png, weapon02b.png
+
+[Assets/Resources/weapons/weapon03] 7
+  UI_w_weapon03.png, UI_w_weapon03_broken.png, weapon03.png, weapon03Shape.png, weapon03b.png, weapon03c.png, weapon03cb.png
+
+[Assets/Resources/weapons/weapon04] 5
+  UI_w_weapon04.png, UI_w_weapon04_broken.png, weapon04.png, weapon04Shape.png, weapon04b.png
+
+[Assets/Resources/weapons/weapon04bomb] 5
+  UI_w_weapon04Bomb.png, UI_w_weapon04Bomb_broken.png, weapon04Bomb.png, weapon04BombShape.png, weapon04bBomb.png
+
+[Assets/Resources/weapons/weapon05] 5
+  UI_w_weapon05.png, UI_w_weapon05_broken.png, weapon05.png, weapon05Shape.png, weapon05b.png
+
+[Assets/Resources/weapons/weapon06] 5
+  UI_w_weapon06.png, UI_w_weapon06_broken.png, weapon06.png, weapon06Shape.png, weapon06b.png
+
+[Assets/Resources/weapons/weapon07] 5
+  UI_w_weapon07.png, UI_w_weapon07_broken.png, weapon07.png, weapon07Shape.png, weapon07b.png
+
+[Assets/Resources/weapons/weapon08] 5
+  UI_w_weapon08.png, UI_w_weapon08_broken.png, weapon08.png, weapon08Shape.png, weapon08b.png
+
+[Assets/Resources/weapons/weapon09] 6
+  UI_w_weapon09.png, UI_w_weapon09_broken.png, weapon09.png, weapon09Shape.png, weapon09_hit.png, weapon09b.png
+
+[Assets/Resources/world] 1
+  bg_w00_menu.png
+
+[Assets/Sprites] 231
+  Background.png, Bomb.png, France.png, InputFieldBackground.png, KT_bar_bg.png, KT_bar_box.png, KT_bar_fill.png, SpiderAttack.png, UI_ads_ico.png, UI_btn_heroes.png, UI_btn_shop.png, UI_btn_weapons.png, UI_bubble.png, UI_cards_mini.png, UI_chest_box.png, UI_lifebar.png, UI_lifebar_monster.png, UI_mini_arrow.png, UI_mission_banner.png, UI_pink_arrow.png, UI_price_badge.png, UI_reward_questionmark.png, UI_round_counter.png, UI_surprise_ico.png, UI_vignette.png, UI_vignette_empty.png, UI_weapon_attk_box.png, UI_weapon_bg.png, UI_weapon_empty.png, UI_weapon_menu_bg.png, UI_weapon_selected_bg.png, United-Kingdom.png, acorn_attack.png, acorn_hit01.png, acorn_hit02.png, acorn_idle.png, acorn_jump.png, attack_ico.png, bg_w00.png, bg_w00_overlayBottom.png, bg_w00_overlayTop.png, bg_w01.png, bg_w01_overlayTop.png, bg_w02.png, bg_w02_overlayBottom.png, bg_w02_overlayTop.png, box.png, boxWhite.png, box_header.png, box_shadow.png, btn_blue_large.png, btn_buy.png, btn_buy_large.png, btn_close.png, btn_disabled.png, btn_icon_battery.png, btn_icon_music.png, btn_icon_music_off.png, btn_icon_sound.png, btn_icon_sound_off.png, btn_icon_twitter.png, btn_options.png, btn_pause.png, btn_upgrade.png, cards_item_boost.png, cards_item_hero.png, cards_item_long.png, cards_item_medium.png, cards_item_reward.png, cards_item_short.png, chest_big_hit.png, chest_big_idle.png, chest_big_open.png, chest_locked-idle.png, chest_medium_hit.png, chest_medium_idle.png, chest_medium_open.png, chest_pub_hit.png, chest_pub_idle.png, chest_pub_open.png, chest_pub_sleep.png, chest_small_hit.png, chest_small_hit_d1.png, chest_small_idle.png, chest_small_idle_d1.png, chest_small_open.png, coin_ico.png, critical_anim01.png, critical_hit04.png, dragon_attack.png, dragon_hit01.png, dragon_hit02.png, dragon_idle.png, dragon_jump.png, exclamation_mark01.png, explosion0001.png, eye_attack01.png, eye_attack02.png, eye_critical.png, eye_hit.png, eye_idle.png, fishman_attack.png, fishman_hit01.png, fishman_hit02.png, fishman_idle.png, fishman_jump.png, flame01.png, frog_attack.png, frog_hit01.png, frog_hit02.png, frog_idle.png, frog_jump.png, ghost_attack01.png, ghost_attack02.png, ghost_critical.png, ghost_hit.png, ghost_idle.png, header_footer.png, heal_fx01.png, heart_empty.png, heart_full.png, heart_ico.png, hero00_attack.png, hero00_death01.png, hero00_death02.png, hero00_death03.png, hero00_dodge.png, hero00_hit01.png, hero00_hit02.png, hero00_idle.png, hero00_jump.png, hero00_run01.png, hero00_run02.png, hero00_surprised.png, hero00_weapon.png, hero00_win.png, iPhoneX_screenLayout_inverted_portrait.png, ico_skull_border.png, impact01.png, key_chest_big.png, key_chest_big_overlay.png, knight01.png, leech_attack.png, leech_hit01.png, leech_hit02.png, leech_idle.png, leech_jump.png, lootCoin.png, lootCoinsPack01.png, lootCoinsPack02.png, lootCoinsPack03.png, lootKey.png, lootKingToken.png, lootLife.png, miss_anim01.png, mushroom_attack01.png, mushroom_attack02.png, mushroom_hit01.png, mushroom_hit02.png, mushroom_idle.png, notification.png, petrified_FX_over01.png, petrified_FX_under01.png, petrified_hit.png, petrified_idle.png, petrifying_spell09.png, popup_slice9.png, popup_weapons.png, popup_weapons_small.png, rays.png, roundedBar.png, ruby_ico.png, salamanderAttackFX.png, salamander_attack.png, salamander_hit01.png, salamander_hit02.png, salamander_idle.png, salamander_jump.png, shadow.png, shadow_gradiant.png, shadow_gradiant_bottom.png, shadow_highlight.png, skeleton_attack01.png, skeleton_attack02.png, skeleton_critical.png, skeleton_hit.png, skeleton_idle.png, slice9_popup.png, snake_attack01.png, snake_attack02.png, snake_critical.png, snake_hit.png, snake_idle.png, sparkling0020.png, sparkling_collect0008.png, spider_attack01.png, spider_attack02.png, spider_critical.png, spider_hit.png, spider_idle.png, splash01.png, square_round.png, strawberry_attack.png, strawberry_critical.png, strawberry_hit.png, strawberry_idle.png, strawberry_jump.png, tab_selected.png, target.png, target_critical.png, target_triangle.png, target_weak.png, toxic_gaz0007.png, toxic_mushroom_attack.png, toxic_mushroom_hit01.png, toxic_mushroom_hit02.png, toxic_mushroom_idle.png, toxic_mushroom_jump.png, trompettiste.png, underwater01.png, unlock_chest_anim01.png, upgrade_available.png, w_arrow_hit.png, weak_anim01.png, whiteSquare.png, whiteSquareTransparent.png, woodlog_attack.png, woodlog_hit01.png, woodlog_hit02.png, woodlog_idle.png, woodlog_jump.png
+
+=== LOGO REFS ===
+Assets/Images/gaLogo.png <- ['Assets/Resources/gameanalytics/Settings.asset']
+
+=== TEXT SAMPLES (decoded, unique) ===
+'3小时59分'
+'7小时59分'
+'8小时46分'
+'上一世界'
+'下一世界！'
+'世界 2 - 鹰巢深窟'
+'中距离'
+'云倾'
+'任务'
+'任务完成'
+'你离开期间获得了'
+'免费！'
+'关卡完成！'
+'击败怪物以解锁此任务'
+'升级'
+'商店'
+'奖励'
+'完成这些任务即可解锁下一世界！'
+'已选择'
+'广告'
+'得分: 888'
+'新任务倒计时: '
+'暂无广告'
+'暂时没有可用的广告。\n\n请稍后再试！'
+'最高: 888'
+'未找到'
+'欢迎回来'
+'每日任务'
+'点击继续'
+'用斧击杀10只'
+'用磐岳锤击杀30只怪物。'
+'短距离'
+'磐岳锤'
+'第1回合'
+'等级'
+'等级 1'
+'等级 10 '
+'等级 17'
+'缺少金币'
+'观看广告'
+'观看短视频广告即可获得奖励！'
+'解锁 '
+'铁锤'
+'需要先解锁之前的世界才能进入。'
+'需要更多金币？\n前往商店！'
+'领取奖励'
+'领取！'
+'高级'
+
+=== SPRITE FAMILY FRAME COUNTS (top) ===
+35 sparkling
+23 heal_fx
+22 explosion
+20 unlock_chest_anim
+19 underwater
+18 petrified_FX_over
+18 petrified_FX_under
+17 toxic_gaz
+15 critical_anim
+15 miss_anim
+15 sparkling_collect
+15 weak_anim
+14 petrifying_spell
+9 UI_reward_weapon
+9 target-shape_weapon
+9 UI_w_weapon
+9 weapon
+9 critical_hit
+9 splash
+7 exclamation_mark
+6 InlineSpriteAtlas_
+6 flame
+6 knight
+5 shopProductRubies
+5 impact
+3 shopProductCoins
+3 UI_shop_chest
+3 bg_w
+3 hero00_death
+3 lootCoinsPack
+2 ima
+2 EmojiOne.png
+2 UI_hero
+2 L_EN.png
+2 L_ES.png
+2 L_FR.png
+2 chestPremium
+2 lootCoin.png
+2 acorn_hit
+2 dragon_hit
+TOTAL png in assets: 713

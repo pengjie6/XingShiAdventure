@@ -73,7 +73,7 @@ public class UIMenuGameOverContinue : UIMenuPopup
 		_descriptionText.text = $"英雄生命: +{25}%";
 		bool interactable = App.Instance.Player.LootManager.CanAfford(continuePrice.LootId, continuePrice.Amount);
 		_purchaseContinueButton.interactable = interactable;
-		_purchaseContinueButton.SetDisabledExplanation("红宝石不足");
+		_purchaseContinueButton.SetDisabledExplanation("黛玉髓不足");
 		base.OnPush();
 	}
 

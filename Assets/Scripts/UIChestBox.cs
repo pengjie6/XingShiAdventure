@@ -107,7 +107,7 @@ public class UIChestBox : MonoBehaviour
 			LootProfile price = _chestData.GetPrice();
 			_priceText.text = ((price.Amount > 0) ? (price.Amount + InlineSprites.GetLootInlineSprite(price.LootId)) : string.Empty);
 			UpdatePrice();
-			Button.SetDisabledExplanation("红宝石不足");
+			Button.SetDisabledExplanation("黛玉髓不足");
 		}
 		if (_countText != null)
 		{
