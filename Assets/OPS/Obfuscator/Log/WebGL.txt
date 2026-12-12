@@ -1530,12 +1530,12 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in WeaponBG of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in WeaponBG of type UIGradient
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Backgrounds of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemImage of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemImage of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemImage of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Content of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Content of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Content of type UnityEngine.UI.Image
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemImage of type UnityEngine.RectTransform
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemImage of type UnityEngine.CanvasRenderer
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemImage of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemText of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemText of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ItemText of type TMPro.TextMeshProUGUI
@@ -4511,12 +4511,12 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for WeaponBG (1):
   - UIGradient
 
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for ItemImage
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for ItemImage (1):
-  - UnityEngine.UI.Image
-
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Content
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Content (1):
+  - UnityEngine.UI.Image
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for ItemImage
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for ItemImage (1):
   - UnityEngine.UI.Image
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference TMPro.TextMeshProUGUI for ItemText
